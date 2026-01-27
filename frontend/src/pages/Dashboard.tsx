@@ -11,14 +11,14 @@ import { api } from '../services/api';
 
 export function Dashboard() {
   const { data: overview, loading: overviewLoading } = useApi(() => api.getOverview(), []);
-  const { data: skills, loading: skillsLoading } = useApi(() => api.getSkillsRanking(), []);
+  const { data: discoveredTools, loading: toolsLoading } = useApi(() => api.getDiscoveredTools(3, 50), []);
   const { data: departments, loading: deptsLoading } = useApi(() => api.getByDepartment(), []);
   const { data: companyAnalytics } = useApi(() => api.getByCompany(), []);
 
-  const topSkillsData = useMemo(() => {
-    if (!skills) return [];
-    return skills.slice(0, 12).map(s => ({ name: s.name, value: s.percentage }));
-  }, [skills]);
+  const topToolsData = useMemo(() => {
+    if (!discoveredTools) return [];
+    return discoveredTools.slice(0, 12).map(t => ({ name: t.name, value: t.percentage }));
+  }, [discoveredTools]);
 
   const deptData = useMemo(() => {
     if (!departments) return [];
@@ -42,7 +42,7 @@ export function Dashboard() {
     };
   }, [companyAnalytics]);
 
-  const loading = overviewLoading || skillsLoading || deptsLoading;
+  const loading = overviewLoading || toolsLoading || deptsLoading;
 
   if (loading) {
     return (
@@ -60,15 +60,15 @@ export function Dashboard() {
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: '1rem', marginBottom: '1.5rem' }}>
         <StatCard value={overview?.total_jobs || 0} label="Total Jobs" />
         <StatCard value={overview?.total_companies || 8} label="Companies" />
-        <StatCard value={overview?.total_skills || 0} label="Skills Tracked" />
+        <StatCard value={discoveredTools?.length || 0} label="Tools Discovered" />
         <StatCard value={`${overview?.remote_percentage || 0}%`} label="Remote Roles" />
       </div>
 
       {/* Charts Row 1 */}
       <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1.5rem', marginBottom: '1.5rem' }}>
         <Card>
-          <h3 style={{ marginBottom: '1rem', fontSize: '1rem', fontWeight: 600 }}>Top Skills in Demand</h3>
-          <BarChart data={topSkillsData} width={480} height={360} />
+          <h3 style={{ marginBottom: '1rem', fontSize: '1rem', fontWeight: 600 }}>Tools & Technologies</h3>
+          <BarChart data={topToolsData} width={480} height={360} />
         </Card>
         <Card>
           <h3 style={{ marginBottom: '1rem', fontSize: '1rem', fontWeight: 600 }}>Company Comparison</h3>

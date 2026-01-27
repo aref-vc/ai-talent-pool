@@ -33,3 +33,11 @@ export interface SkillMatrixEntry {
   skill: string;
   count: number;
 }
+
+export interface DiscoveredTool {
+  name: string;
+  total_mentions: number;
+  job_count: number;
+  is_known: boolean;
+  percentage: number;
+}

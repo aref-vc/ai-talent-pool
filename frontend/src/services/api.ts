@@ -1,4 +1,4 @@
-import type { Job, JobDetail, Company, AnalyticsOverview, Skill, CompanyAnalytics, DepartmentAnalytics, SkillMatrixEntry } from '../types';
+import type { Job, JobDetail, Company, AnalyticsOverview, Skill, CompanyAnalytics, DepartmentAnalytics, SkillMatrixEntry, DiscoveredTool } from '../types';
 
 const API_BASE = '/api';
 
@@ -37,6 +37,10 @@ export const api = {
   getByCompany: () => fetchJson<CompanyAnalytics[]>('/analytics/by-company'),
   getByDepartment: () => fetchJson<DepartmentAnalytics[]>('/analytics/by-department'),
   getSkillMatrix: () => fetchJson<SkillMatrixEntry[]>('/analytics/skill-matrix'),
+  getDiscoveredTools: (minCount = 3, limit = 100) =>
+    fetchJson<DiscoveredTool[]>(`/analytics/discovered-tools?min_count=${minCount}&limit=${limit}`),
+  getDiscoveredToolsByCompany: (minCount = 2) =>
+    fetchJson<Record<string, { name: string; count: number; is_known: boolean }[]>>(`/analytics/discovered-tools/by-company?min_count=${minCount}`),
 
   // Scraper
   runScraper: () => fetch(`${API_BASE}/scraper/run`, { method: 'POST' }),
