@@ -1,13 +1,5 @@
 [
   {
-    "name": "Harness",
-    "type": "tool",
-    "category": "ci_cd",
-    "total_mentions": 144,
-    "job_count": 140,
-    "percentage": 9.2
-  },
-  {
     "name": "AWS",
     "type": "tool",
     "category": "cloud_platforms",

@@ -155,7 +155,7 @@ TOOL_TAXONOMY = {
         "ZoomInfo": ["zoominfo"],
         "Clearbit": ["clearbit"],
         "6sense": ["6sense"],
-        "Clari": ["clari"],
+        "Clari": ["clari.com", "clari crm", "clari revenue"],
     },
     "support_service": {
         "Zendesk": ["zendesk"],
@@ -191,7 +191,7 @@ TOOL_TAXONOMY = {
     "analytics_bi": {
         "Amplitude": ["amplitude"],
         "Mixpanel": ["mixpanel"],
-        "Segment": ["segment"],
+        "Segment": ["segment.io", "segment.com", "twilio segment"],
         "Looker": ["looker"],
         "Tableau": ["tableau"],
         "Power BI": ["power bi", "powerbi"],
@@ -222,7 +222,7 @@ TOOL_TAXONOMY = {
         "GitHub Actions": ["github actions"],
         "GitLab CI": ["gitlab ci"],
         "ArgoCD": ["argocd", "argo cd"],
-        "Harness": ["harness"],
+        "Harness": ["harness ci", "harness cd", "harness.io", "harness platform"],
         "Buildkite": ["buildkite"],
     },
     "erp_finance": {
