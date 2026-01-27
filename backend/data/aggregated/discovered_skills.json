@@ -11,7 +11,7 @@
     "name": "Multimodal",
     "type": "skill",
     "category": "ai_concepts",
-    "total_mentions": 528,
+    "total_mentions": 526,
     "job_count": 419,
     "percentage": 27.6
   },
@@ -19,8 +19,8 @@
     "name": "LLM",
     "type": "skill",
     "category": "ai_concepts",
-    "total_mentions": 233,
-    "job_count": 172,
+    "total_mentions": 232,
+    "job_count": 171,
     "percentage": 11.3
   },
   {

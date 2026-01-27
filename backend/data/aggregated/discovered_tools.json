@@ -3,7 +3,7 @@
     "name": "OpenAI API",
     "type": "tool",
     "category": "ai_services",
-    "total_mentions": 1085,
+    "total_mentions": 1084,
     "job_count": 499,
     "percentage": 32.9
   },
@@ -48,36 +48,12 @@
     "percentage": 6.0
   },
   {
-    "name": "Stripe",
-    "type": "tool",
-    "category": "erp_finance",
-    "total_mentions": 91,
-    "job_count": 80,
-    "percentage": 5.3
-  },
-  {
     "name": "Gemini API",
     "type": "tool",
     "category": "ai_services",
-    "total_mentions": 288,
+    "total_mentions": 287,
     "job_count": 71,
     "percentage": 4.7
-  },
-  {
-    "name": "Datadog",
-    "type": "tool",
-    "category": "devops_monitoring",
-    "total_mentions": 73,
-    "job_count": 71,
-    "percentage": 4.7
-  },
-  {
-    "name": "Miro",
-    "type": "tool",
-    "category": "collaboration",
-    "total_mentions": 69,
-    "job_count": 68,
-    "percentage": 4.5
   },
   {
     "name": "Azure",
@@ -115,9 +91,9 @@
     "name": "Outreach",
     "type": "tool",
     "category": "crm_sales",
-    "total_mentions": 71,
-    "job_count": 32,
-    "percentage": 2.1
+    "total_mentions": 67,
+    "job_count": 31,
+    "percentage": 2.0
   },
   {
     "name": "Grafana Cloud",
@@ -155,7 +131,7 @@
     "name": "Codex",
     "type": "tool",
     "category": "ai_services",
-    "total_mentions": 96,
+    "total_mentions": 94,
     "job_count": 19,
     "percentage": 1.3
   },
@@ -198,6 +174,14 @@
     "total_mentions": 18,
     "job_count": 18,
     "percentage": 1.2
+  },
+  {
+    "name": "Stripe",
+    "type": "tool",
+    "category": "erp_finance",
+    "total_mentions": 22,
+    "job_count": 16,
+    "percentage": 1.1
   },
   {
     "name": "Zoom",
@@ -340,6 +324,14 @@
     "type": "tool",
     "category": "ai_services",
     "total_mentions": 8,
+    "job_count": 4,
+    "percentage": 0.3
+  },
+  {
+    "name": "Datadog",
+    "type": "tool",
+    "category": "devops_monitoring",
+    "total_mentions": 4,
     "job_count": 4,
     "percentage": 0.3
   },

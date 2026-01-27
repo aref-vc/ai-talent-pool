@@ -14,6 +14,19 @@ COMPANY_NAMES = {
     "lovable", "cohere", "stability", "midjourney", "runway", "hugging face",
 }
 
+# Patterns to identify boilerplate/about sections to remove
+BOILERPLATE_PATTERNS = [
+    # Investor mentions
+    r"(?:founders?|operators?|investors?|backed by|funded by|investment from|capital from).*?(?:stripe|datadog|miro|webflow|accel|kleiner|sequoia|andreessen|benchmark|greylock|index|insight|general catalyst|tiger global|coatue|softbank|y combinator|yc|a16z)[\w\s,&]*?(?:\.|$)",
+    # Company intro boilerplate
+    r"(?:synthesia|elevenlabs|cursor|lovable) is (?:the world's|a leading|an ai).*?(?:series [a-f]|funding round|valuation|raised \$).*?(?:\.|$)",
+    # Funding announcements
+    r"following our recent.*?funding.*?(?:valuation|stands at).*?(?:\.|$)",
+    r"our total funding exceeds.*?(?:investors?|capital).*?(?:\.|$)",
+    # About company sections
+    r"about (?:synthesia|elevenlabs|cursor|lovable|the company).*?(?=\n\n|\n[A-Z]|responsibilities|requirements|qualifications|what you|about the role|the role|we are looking)",
+]
+
 # Generic terms to exclude
 NON_ITEM_TERMS = {
     # Business/HR terms
@@ -46,6 +59,10 @@ class TextAnalyzer:
     def __init__(self):
         self.company_names = {c.lower() for c in COMPANY_NAMES}
         self.non_item_terms = {t.lower() for t in NON_ITEM_TERMS}
+        self.boilerplate_patterns = [
+            re.compile(p, re.IGNORECASE | re.DOTALL)
+            for p in BOILERPLATE_PATTERNS
+        ]
 
     def _is_excluded(self, name: str) -> bool:
         """Check if a name should be excluded."""
@@ -56,12 +73,21 @@ class TextAnalyzer:
             len(normalized) < 2
         )
 
+    def _clean_text(self, text: str) -> str:
+        """Remove boilerplate sections that mention tools in non-requirement context."""
+        cleaned = text
+        for pattern in self.boilerplate_patterns:
+            cleaned = pattern.sub(" ", cleaned)
+        return cleaned
+
     def extract_from_text(self, text: str) -> dict:
         """Extract skills and tools from text, returning categorized results."""
         if not text:
             return {"skills": Counter(), "tools": Counter()}
 
-        text_lower = text.lower()
+        # Remove boilerplate sections before analysis
+        cleaned_text = self._clean_text(text)
+        text_lower = cleaned_text.lower()
         skills = Counter()
         tools = Counter()
 
