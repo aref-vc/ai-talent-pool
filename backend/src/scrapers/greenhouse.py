@@ -7,14 +7,9 @@ class GreenhouseScraper(BaseScraper):
 
     async def scrape(self) -> list[dict[str, Any]]:
         jobs = []
-        # Greenhouse embeds job data in the page as JSON
-        response = await self.client.get(self.base_url)
 
-        if response.status_code != 200:
-            return jobs
-
-        # Try to parse the JSON API endpoint
-        api_url = f"https://boards-api.greenhouse.io/v1/boards/{self.company_id}/jobs"
+        # Greenhouse has a JSON API with ?content=true to get descriptions
+        api_url = f"https://boards-api.greenhouse.io/v1/boards/{self.company_id}/jobs?content=true"
         api_response = await self.client.get(api_url)
 
         if api_response.status_code == 200:
@@ -32,6 +27,9 @@ class GreenhouseScraper(BaseScraper):
             departments = data.get("departments", [])
             department = departments[0]["name"] if departments else "General"
 
+            # Get the job content/description
+            content = data.get("content", "")
+
             return self._make_job(
                 id=str(data["id"]),
                 title=data["title"],
@@ -39,16 +37,7 @@ class GreenhouseScraper(BaseScraper):
                 location=location,
                 url=data["absolute_url"],
                 is_remote="remote" in location.lower(),
+                description=content,
             )
         except (KeyError, IndexError):
             return None
-
-    async def get_job_details(self, job_id: str) -> dict[str, Any] | None:
-        """Fetch full job description."""
-        api_url = f"https://boards-api.greenhouse.io/v1/boards/{self.company_id}/jobs/{job_id}"
-        response = await self.client.get(api_url)
-
-        if response.status_code == 200:
-            data = response.json()
-            return {"description": data.get("content", "")}
-        return None

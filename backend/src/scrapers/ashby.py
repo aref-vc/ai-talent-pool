@@ -33,6 +33,9 @@ class AshbyScraper(BaseScraper):
             if isinstance(department, dict):
                 department = department.get("name", "General")
 
+            # Ashby includes description in descriptionHtml or descriptionPlain
+            description = data.get("descriptionHtml", "") or data.get("descriptionPlain", "")
+
             return self._make_job(
                 id=data["id"],
                 title=data["title"],
@@ -40,6 +43,7 @@ class AshbyScraper(BaseScraper):
                 location=location,
                 url=f"{self.base_url}/{data['id']}",
                 is_remote=data.get("isRemote", False) or "remote" in str(location).lower(),
+                description=description,
             )
         except KeyError:
             return None

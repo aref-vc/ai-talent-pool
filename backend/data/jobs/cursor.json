@@ -1,0 +1,622 @@
+[
+  {
+    "id": "cursor-0",
+    "title": "Account ExecutiveGTM\u00b7Full-time\u00b7SF / NYApply \u2192",
+    "company": "Cursor",
+    "department": "Engineering",
+    "location": "San Francisco, CA",
+    "url": "https://cursor.com/careers/account-executive",
+    "is_remote": false,
+    "description": ""
+  },
+  {
+    "id": "cursor-1",
+    "title": "AI Deployment ManagerGTM\u00b7Full-time\u00b7SF / NYApply \u2192",
+    "company": "Cursor",
+    "department": "Engineering",
+    "location": "San Francisco, CA",
+    "url": "https://cursor.com/careers/ai-deployment-manager",
+    "is_remote": false,
+    "description": ""
+  },
+  {
+    "id": "cursor-2",
+    "title": "Brand DesignerEngineering\u00b7Full-time\u00b7New YorkApply \u2192",
+    "company": "Cursor",
+    "department": "Engineering",
+    "location": "San Francisco, CA",
+    "url": "https://cursor.com/careers/brand-designer",
+    "is_remote": false,
+    "description": ""
+  },
+  {
+    "id": "cursor-3",
+    "title": "Campus LeadGTM\u00b7Full-time\u00b7SF / NY / RemoteApply \u2192",
+    "company": "Cursor",
+    "department": "Engineering",
+    "location": "Remote",
+    "url": "https://cursor.com/careers/campus-lead",
+    "is_remote": true,
+    "description": ""
+  },
+  {
+    "id": "cursor-4",
+    "title": "Community LeadGTM\u00b7Full-time\u00b7SF / NY / RemoteApply \u2192",
+    "company": "Cursor",
+    "department": "Engineering",
+    "location": "Remote",
+    "url": "https://cursor.com/careers/community-lead",
+    "is_remote": true,
+    "description": ""
+  },
+  {
+    "id": "cursor-5",
+    "title": "Community Support EngineerUser Ops\u00b7Full-time\u00b7RemoteApply \u2192",
+    "company": "Cursor",
+    "department": "Engineering",
+    "location": "Remote",
+    "url": "https://cursor.com/careers/community-support-engineer",
+    "is_remote": true,
+    "description": ""
+  },
+  {
+    "id": "cursor-6",
+    "title": "Data Engineer, AnalyticsEngineering\u00b7Full-time\u00b7SF / NYApply \u2192",
+    "company": "Cursor",
+    "department": "Engineering",
+    "location": "San Francisco, CA",
+    "url": "https://cursor.com/careers/data-engineer-analytics",
+    "is_remote": false,
+    "description": ""
+  },
+  {
+    "id": "cursor-7",
+    "title": "Design EngineerEngineering\u00b7Full-time\u00b7SF / NYApply \u2192",
+    "company": "Cursor",
+    "department": "Engineering",
+    "location": "San Francisco, CA",
+    "url": "https://cursor.com/careers/design-engineer",
+    "is_remote": false,
+    "description": ""
+  },
+  {
+    "id": "cursor-8",
+    "title": "Engineering Manager, Client InfrastructureEngineering\u00b7Full-time\u00b7SF / NYApply \u2192",
+    "company": "Cursor",
+    "department": "Engineering",
+    "location": "San Francisco, CA",
+    "url": "https://cursor.com/careers/engineering-manager-client-infrastructure",
+    "is_remote": false,
+    "description": ""
+  },
+  {
+    "id": "cursor-9",
+    "title": "Engineering Manager, DevExEngineering\u00b7Full-time\u00b7SF / NYApply \u2192",
+    "company": "Cursor",
+    "department": "Engineering",
+    "location": "San Francisco, CA",
+    "url": "https://cursor.com/careers/engineering-manager-devex",
+    "is_remote": false,
+    "description": ""
+  },
+  {
+    "id": "cursor-10",
+    "title": "Engineering Manager, InfrastructureEngineering\u00b7Full-time\u00b7SF / NYApply \u2192",
+    "company": "Cursor",
+    "department": "Engineering",
+    "location": "San Francisco, CA",
+    "url": "https://cursor.com/careers/engineering-manager-infrastructure",
+    "is_remote": false,
+    "description": ""
+  },
+  {
+    "id": "cursor-11",
+    "title": "Field EngineerGTM\u00b7Full-time\u00b7SF / NYApply \u2192",
+    "company": "Cursor",
+    "department": "Engineering",
+    "location": "San Francisco, CA",
+    "url": "https://cursor.com/careers/field-engineer",
+    "is_remote": false,
+    "description": ""
+  },
+  {
+    "id": "cursor-12",
+    "title": "Field Engineering ManagerGTM\u00b7Full-time\u00b7SF / NYApply \u2192",
+    "company": "Cursor",
+    "department": "Engineering",
+    "location": "San Francisco, CA",
+    "url": "https://cursor.com/careers/field-engineering-manager",
+    "is_remote": false,
+    "description": ""
+  },
+  {
+    "id": "cursor-13",
+    "title": "GrowthGTM\u00b7Full-time\u00b7San FranciscoApply \u2192",
+    "company": "Cursor",
+    "department": "Engineering",
+    "location": "San Francisco, CA",
+    "url": "https://cursor.com/careers/growth",
+    "is_remote": false,
+    "description": ""
+  },
+  {
+    "id": "cursor-14",
+    "title": "Manager, AI DeploymentGTM\u00b7Full-time\u00b7SF / NYApply \u2192",
+    "company": "Cursor",
+    "department": "Engineering",
+    "location": "San Francisco, CA",
+    "url": "https://cursor.com/careers/manager-ai-deployment",
+    "is_remote": false,
+    "description": ""
+  },
+  {
+    "id": "cursor-15",
+    "title": "Product DesignerEngineering\u00b7Full-time\u00b7SF / NYApply \u2192",
+    "company": "Cursor",
+    "department": "Engineering",
+    "location": "San Francisco, CA",
+    "url": "https://cursor.com/careers/product-designer",
+    "is_remote": false,
+    "description": ""
+  },
+  {
+    "id": "cursor-16",
+    "title": "Research ScientistEngineering\u00b7Full-time\u00b7SF / NYApply \u2192",
+    "company": "Cursor",
+    "department": "Engineering",
+    "location": "San Francisco, CA",
+    "url": "https://cursor.com/careers/research-scientist",
+    "is_remote": false,
+    "description": ""
+  },
+  {
+    "id": "cursor-17",
+    "title": "Sales ManagerGTM\u00b7Full-time\u00b7SF / NYApply \u2192",
+    "company": "Cursor",
+    "department": "Engineering",
+    "location": "San Francisco, CA",
+    "url": "https://cursor.com/careers/sales-manager",
+    "is_remote": false,
+    "description": ""
+  },
+  {
+    "id": "cursor-18",
+    "title": "Security GRC EngineerEngineering\u00b7Full-time\u00b7SF / NYApply \u2192",
+    "company": "Cursor",
+    "department": "Engineering",
+    "location": "San Francisco, CA",
+    "url": "https://cursor.com/careers/security-grc-engineer",
+    "is_remote": false,
+    "description": ""
+  },
+  {
+    "id": "cursor-19",
+    "title": "Software Engineer, Client InfrastructureEngineering\u00b7Full-time\u00b7SF / NY / RemoteApply \u2192",
+    "company": "Cursor",
+    "department": "Engineering",
+    "location": "Remote",
+    "url": "https://cursor.com/careers/software-engineer-client-infrastructure",
+    "is_remote": true,
+    "description": ""
+  },
+  {
+    "id": "cursor-20",
+    "title": "Software Engineer, Data InfrastructureEngineering\u00b7Full-time\u00b7SF / NYApply \u2192",
+    "company": "Cursor",
+    "department": "Engineering",
+    "location": "San Francisco, CA",
+    "url": "https://cursor.com/careers/software-engineer-data-infrastructure",
+    "is_remote": false,
+    "description": ""
+  },
+  {
+    "id": "cursor-21",
+    "title": "Software Engineer, DevExEngineering\u00b7Full-time\u00b7SF / NYApply \u2192",
+    "company": "Cursor",
+    "department": "Engineering",
+    "location": "San Francisco, CA",
+    "url": "https://cursor.com/careers/software-engineer-devex",
+    "is_remote": false,
+    "description": ""
+  },
+  {
+    "id": "cursor-22",
+    "title": "Software Engineer, EnterpriseEngineering\u00b7Full-time\u00b7SF / NYApply \u2192",
+    "company": "Cursor",
+    "department": "Engineering",
+    "location": "San Francisco, CA",
+    "url": "https://cursor.com/careers/software-engineer-enterprise",
+    "is_remote": false,
+    "description": ""
+  },
+  {
+    "id": "cursor-23",
+    "title": "Software Engineer, GrowthEngineering\u00b7Full-time\u00b7SF / NYApply \u2192",
+    "company": "Cursor",
+    "department": "Engineering",
+    "location": "San Francisco, CA",
+    "url": "https://cursor.com/careers/software-engineer-growth",
+    "is_remote": false,
+    "description": ""
+  },
+  {
+    "id": "cursor-24",
+    "title": "Software Engineer, InfrastructureEngineering\u00b7Full-time\u00b7SF / NYApply \u2192",
+    "company": "Cursor",
+    "department": "Engineering",
+    "location": "San Francisco, CA",
+    "url": "https://cursor.com/careers/software-engineer-infrastructure",
+    "is_remote": false,
+    "description": ""
+  },
+  {
+    "id": "cursor-25",
+    "title": "Software Engineer, ML ResearchEngineering\u00b7Full-time\u00b7SF / NYApply \u2192",
+    "company": "Cursor",
+    "department": "Engineering",
+    "location": "San Francisco, CA",
+    "url": "https://cursor.com/careers/software-engineer-ml-research",
+    "is_remote": false,
+    "description": ""
+  },
+  {
+    "id": "cursor-26",
+    "title": "Software Engineer, ProductEngineering\u00b7Full-time\u00b7SF / NYApply \u2192",
+    "company": "Cursor",
+    "department": "Engineering",
+    "location": "San Francisco, CA",
+    "url": "https://cursor.com/careers/software-engineer-product",
+    "is_remote": false,
+    "description": ""
+  },
+  {
+    "id": "cursor-27",
+    "title": "Software Engineer, SecurityEngineering\u00b7Full-time\u00b7SF / NYApply \u2192",
+    "company": "Cursor",
+    "department": "Engineering",
+    "location": "San Francisco, CA",
+    "url": "https://cursor.com/careers/software-engineer-security",
+    "is_remote": false,
+    "description": ""
+  },
+  {
+    "id": "cursor-28",
+    "title": "Software Engineer, User OperationsUser Ops\u00b7Full-time\u00b7SF / NY / RemoteApply \u2192",
+    "company": "Cursor",
+    "department": "Engineering",
+    "location": "Remote",
+    "url": "https://cursor.com/careers/software-engineer-user-operations",
+    "is_remote": true,
+    "description": ""
+  },
+  {
+    "id": "cursor-29",
+    "title": "Technical Support EngineerUser Ops\u00b7Full-time\u00b7RemoteApply \u2192",
+    "company": "Cursor",
+    "department": "Engineering",
+    "location": "Remote",
+    "url": "https://cursor.com/careers/technical-support-engineer",
+    "is_remote": true,
+    "description": ""
+  },
+  {
+    "id": "cursor-30",
+    "title": "Technical Support Engineering ManagerUser Ops\u00b7Full-time\u00b7RemoteApply \u2192",
+    "company": "Cursor",
+    "department": "Engineering",
+    "location": "Remote",
+    "url": "https://cursor.com/careers/technical-support-engineering-manager",
+    "is_remote": true,
+    "description": ""
+  },
+  {
+    "id": "cursor-31",
+    "title": "Account ExecutiveGTM\u00b7Full-time\u00b7SF / NYApply \u2192",
+    "company": "Cursor",
+    "department": "Engineering",
+    "location": "San Francisco, CA",
+    "url": "https://cursor.com/careers/account-executive",
+    "is_remote": false,
+    "description": ""
+  },
+  {
+    "id": "cursor-32",
+    "title": "AI Deployment ManagerGTM\u00b7Full-time\u00b7SF / NYApply \u2192",
+    "company": "Cursor",
+    "department": "Engineering",
+    "location": "San Francisco, CA",
+    "url": "https://cursor.com/careers/ai-deployment-manager",
+    "is_remote": false,
+    "description": ""
+  },
+  {
+    "id": "cursor-33",
+    "title": "Brand DesignerEngineering\u00b7Full-time\u00b7New YorkApply \u2192",
+    "company": "Cursor",
+    "department": "Engineering",
+    "location": "San Francisco, CA",
+    "url": "https://cursor.com/careers/brand-designer",
+    "is_remote": false,
+    "description": ""
+  },
+  {
+    "id": "cursor-34",
+    "title": "Campus LeadGTM\u00b7Full-time\u00b7SF / NY / RemoteApply \u2192",
+    "company": "Cursor",
+    "department": "Engineering",
+    "location": "Remote",
+    "url": "https://cursor.com/careers/campus-lead",
+    "is_remote": true,
+    "description": ""
+  },
+  {
+    "id": "cursor-35",
+    "title": "Community LeadGTM\u00b7Full-time\u00b7SF / NY / RemoteApply \u2192",
+    "company": "Cursor",
+    "department": "Engineering",
+    "location": "Remote",
+    "url": "https://cursor.com/careers/community-lead",
+    "is_remote": true,
+    "description": ""
+  },
+  {
+    "id": "cursor-36",
+    "title": "Community Support EngineerUser Ops\u00b7Full-time\u00b7RemoteApply \u2192",
+    "company": "Cursor",
+    "department": "Engineering",
+    "location": "Remote",
+    "url": "https://cursor.com/careers/community-support-engineer",
+    "is_remote": true,
+    "description": ""
+  },
+  {
+    "id": "cursor-37",
+    "title": "Data Engineer, AnalyticsEngineering\u00b7Full-time\u00b7SF / NYApply \u2192",
+    "company": "Cursor",
+    "department": "Engineering",
+    "location": "San Francisco, CA",
+    "url": "https://cursor.com/careers/data-engineer-analytics",
+    "is_remote": false,
+    "description": ""
+  },
+  {
+    "id": "cursor-38",
+    "title": "Design EngineerEngineering\u00b7Full-time\u00b7SF / NYApply \u2192",
+    "company": "Cursor",
+    "department": "Engineering",
+    "location": "San Francisco, CA",
+    "url": "https://cursor.com/careers/design-engineer",
+    "is_remote": false,
+    "description": ""
+  },
+  {
+    "id": "cursor-39",
+    "title": "Engineering Manager, Client InfrastructureEngineering\u00b7Full-time\u00b7SF / NYApply \u2192",
+    "company": "Cursor",
+    "department": "Engineering",
+    "location": "San Francisco, CA",
+    "url": "https://cursor.com/careers/engineering-manager-client-infrastructure",
+    "is_remote": false,
+    "description": ""
+  },
+  {
+    "id": "cursor-40",
+    "title": "Engineering Manager, DevExEngineering\u00b7Full-time\u00b7SF / NYApply \u2192",
+    "company": "Cursor",
+    "department": "Engineering",
+    "location": "San Francisco, CA",
+    "url": "https://cursor.com/careers/engineering-manager-devex",
+    "is_remote": false,
+    "description": ""
+  },
+  {
+    "id": "cursor-41",
+    "title": "Engineering Manager, InfrastructureEngineering\u00b7Full-time\u00b7SF / NYApply \u2192",
+    "company": "Cursor",
+    "department": "Engineering",
+    "location": "San Francisco, CA",
+    "url": "https://cursor.com/careers/engineering-manager-infrastructure",
+    "is_remote": false,
+    "description": ""
+  },
+  {
+    "id": "cursor-42",
+    "title": "Field EngineerGTM\u00b7Full-time\u00b7SF / NYApply \u2192",
+    "company": "Cursor",
+    "department": "Engineering",
+    "location": "San Francisco, CA",
+    "url": "https://cursor.com/careers/field-engineer",
+    "is_remote": false,
+    "description": ""
+  },
+  {
+    "id": "cursor-43",
+    "title": "Field Engineering ManagerGTM\u00b7Full-time\u00b7SF / NYApply \u2192",
+    "company": "Cursor",
+    "department": "Engineering",
+    "location": "San Francisco, CA",
+    "url": "https://cursor.com/careers/field-engineering-manager",
+    "is_remote": false,
+    "description": ""
+  },
+  {
+    "id": "cursor-44",
+    "title": "GrowthGTM\u00b7Full-time\u00b7San FranciscoApply \u2192",
+    "company": "Cursor",
+    "department": "Engineering",
+    "location": "San Francisco, CA",
+    "url": "https://cursor.com/careers/growth",
+    "is_remote": false,
+    "description": ""
+  },
+  {
+    "id": "cursor-45",
+    "title": "Manager, AI DeploymentGTM\u00b7Full-time\u00b7SF / NYApply \u2192",
+    "company": "Cursor",
+    "department": "Engineering",
+    "location": "San Francisco, CA",
+    "url": "https://cursor.com/careers/manager-ai-deployment",
+    "is_remote": false,
+    "description": ""
+  },
+  {
+    "id": "cursor-46",
+    "title": "Product DesignerEngineering\u00b7Full-time\u00b7SF / NYApply \u2192",
+    "company": "Cursor",
+    "department": "Engineering",
+    "location": "San Francisco, CA",
+    "url": "https://cursor.com/careers/product-designer",
+    "is_remote": false,
+    "description": ""
+  },
+  {
+    "id": "cursor-47",
+    "title": "Research ScientistEngineering\u00b7Full-time\u00b7SF / NYApply \u2192",
+    "company": "Cursor",
+    "department": "Engineering",
+    "location": "San Francisco, CA",
+    "url": "https://cursor.com/careers/research-scientist",
+    "is_remote": false,
+    "description": ""
+  },
+  {
+    "id": "cursor-48",
+    "title": "Sales ManagerGTM\u00b7Full-time\u00b7SF / NYApply \u2192",
+    "company": "Cursor",
+    "department": "Engineering",
+    "location": "San Francisco, CA",
+    "url": "https://cursor.com/careers/sales-manager",
+    "is_remote": false,
+    "description": ""
+  },
+  {
+    "id": "cursor-49",
+    "title": "Security GRC EngineerEngineering\u00b7Full-time\u00b7SF / NYApply \u2192",
+    "company": "Cursor",
+    "department": "Engineering",
+    "location": "San Francisco, CA",
+    "url": "https://cursor.com/careers/security-grc-engineer",
+    "is_remote": false,
+    "description": ""
+  },
+  {
+    "id": "cursor-50",
+    "title": "Software Engineer, Client InfrastructureEngineering\u00b7Full-time\u00b7SF / NY / RemoteApply \u2192",
+    "company": "Cursor",
+    "department": "Engineering",
+    "location": "Remote",
+    "url": "https://cursor.com/careers/software-engineer-client-infrastructure",
+    "is_remote": true,
+    "description": ""
+  },
+  {
+    "id": "cursor-51",
+    "title": "Software Engineer, Data InfrastructureEngineering\u00b7Full-time\u00b7SF / NYApply \u2192",
+    "company": "Cursor",
+    "department": "Engineering",
+    "location": "San Francisco, CA",
+    "url": "https://cursor.com/careers/software-engineer-data-infrastructure",
+    "is_remote": false,
+    "description": ""
+  },
+  {
+    "id": "cursor-52",
+    "title": "Software Engineer, DevExEngineering\u00b7Full-time\u00b7SF / NYApply \u2192",
+    "company": "Cursor",
+    "department": "Engineering",
+    "location": "San Francisco, CA",
+    "url": "https://cursor.com/careers/software-engineer-devex",
+    "is_remote": false,
+    "description": ""
+  },
+  {
+    "id": "cursor-53",
+    "title": "Software Engineer, EnterpriseEngineering\u00b7Full-time\u00b7SF / NYApply \u2192",
+    "company": "Cursor",
+    "department": "Engineering",
+    "location": "San Francisco, CA",
+    "url": "https://cursor.com/careers/software-engineer-enterprise",
+    "is_remote": false,
+    "description": ""
+  },
+  {
+    "id": "cursor-54",
+    "title": "Software Engineer, GrowthEngineering\u00b7Full-time\u00b7SF / NYApply \u2192",
+    "company": "Cursor",
+    "department": "Engineering",
+    "location": "San Francisco, CA",
+    "url": "https://cursor.com/careers/software-engineer-growth",
+    "is_remote": false,
+    "description": ""
+  },
+  {
+    "id": "cursor-55",
+    "title": "Software Engineer, InfrastructureEngineering\u00b7Full-time\u00b7SF / NYApply \u2192",
+    "company": "Cursor",
+    "department": "Engineering",
+    "location": "San Francisco, CA",
+    "url": "https://cursor.com/careers/software-engineer-infrastructure",
+    "is_remote": false,
+    "description": ""
+  },
+  {
+    "id": "cursor-56",
+    "title": "Software Engineer, ML ResearchEngineering\u00b7Full-time\u00b7SF / NYApply \u2192",
+    "company": "Cursor",
+    "department": "Engineering",
+    "location": "San Francisco, CA",
+    "url": "https://cursor.com/careers/software-engineer-ml-research",
+    "is_remote": false,
+    "description": ""
+  },
+  {
+    "id": "cursor-57",
+    "title": "Software Engineer, ProductEngineering\u00b7Full-time\u00b7SF / NYApply \u2192",
+    "company": "Cursor",
+    "department": "Engineering",
+    "location": "San Francisco, CA",
+    "url": "https://cursor.com/careers/software-engineer-product",
+    "is_remote": false,
+    "description": ""
+  },
+  {
+    "id": "cursor-58",
+    "title": "Software Engineer, SecurityEngineering\u00b7Full-time\u00b7SF / NYApply \u2192",
+    "company": "Cursor",
+    "department": "Engineering",
+    "location": "San Francisco, CA",
+    "url": "https://cursor.com/careers/software-engineer-security",
+    "is_remote": false,
+    "description": ""
+  },
+  {
+    "id": "cursor-59",
+    "title": "Software Engineer, User OperationsUser Ops\u00b7Full-time\u00b7SF / NY / RemoteApply \u2192",
+    "company": "Cursor",
+    "department": "Engineering",
+    "location": "Remote",
+    "url": "https://cursor.com/careers/software-engineer-user-operations",
+    "is_remote": true,
+    "description": ""
+  },
+  {
+    "id": "cursor-60",
+    "title": "Technical Support EngineerUser Ops\u00b7Full-time\u00b7RemoteApply \u2192",
+    "company": "Cursor",
+    "department": "Engineering",
+    "location": "Remote",
+    "url": "https://cursor.com/careers/technical-support-engineer",
+    "is_remote": true,
+    "description": ""
+  },
+  {
+    "id": "cursor-61",
+    "title": "Technical Support Engineering ManagerUser Ops\u00b7Full-time\u00b7RemoteApply \u2192",
+    "company": "Cursor",
+    "department": "Engineering",
+    "location": "Remote",
+    "url": "https://cursor.com/careers/technical-support-engineering-manager",
+    "is_remote": true,
+    "description": ""
+  }
+]

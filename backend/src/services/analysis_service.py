@@ -1,5 +1,13 @@
 from collections import Counter
 from .storage import StorageService
+from ..parsers.taxonomy import SKILL_TAXONOMY
+
+
+# Build a skill to category mapping
+SKILL_CATEGORIES = {}
+for category, skills in SKILL_TAXONOMY.items():
+    for skill_name in skills.keys():
+        SKILL_CATEGORIES[skill_name] = category
 
 
 class AnalysisService:
@@ -33,7 +41,13 @@ class AnalysisService:
 
         total = len(jobs) or 1
         return [
-            {"id": skill.lower().replace(" ", "-"), "name": skill, "category": "general", "count": count, "percentage": round(count / total * 100, 1)}
+            {
+                "id": skill.lower().replace(" ", "-"),
+                "name": skill,
+                "category": SKILL_CATEGORIES.get(skill, "other"),
+                "count": count,
+                "percentage": round(count / total * 100, 1),
+            }
             for skill, count in skill_counts.items()
         ]
 

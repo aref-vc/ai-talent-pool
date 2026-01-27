@@ -1,0 +1,34 @@
+{
+  "anthropic": {
+    "status": "completed",
+    "timestamp": "2026-01-27T14:42:12.773788"
+  },
+  "deepmind": {
+    "status": "completed",
+    "timestamp": "2026-01-27T14:42:07.964414"
+  },
+  "xai": {
+    "status": "completed",
+    "timestamp": "2026-01-27T14:42:15.105085"
+  },
+  "synthesia": {
+    "status": "completed",
+    "timestamp": "2026-01-27T14:42:16.522247"
+  },
+  "lovable": {
+    "status": "completed",
+    "timestamp": "2026-01-27T14:42:17.077986"
+  },
+  "cursor": {
+    "status": "completed",
+    "timestamp": "2026-01-27T14:42:18.339205"
+  },
+  "openai": {
+    "status": "failed: Target page, context or browser has been closed\nBrowser logs:\n\n<launching> /Users/aref/Library/Caches/ms-playwright/chromium-1097/chrome-mac/Chromium.app/Contents/MacOS/Chromium --disable-field-trial-config --disable-background-networking --enable-features=NetworkService,NetworkServiceInProcess --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=ImprovedCookieControls,LazyFrameLoading,GlobalMediaControls,DestroyProfileOnBrowserClose,MediaRouter,DialMediaRouteProvider,AcceptCHFrame,AutoExpandDetailsElement,CertificateTransparencyComponentUpdater,AvoidUnnecessaryBeforeUnloadCheckSync,Translate,HttpsUpgrades,PaintHolding --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --enable-automation --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --enable-use-zoom-for-dsf=false --use-angle --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --user-data-dir=/var/folders/29/177lnn0j6qz7lsz0_lkgyrp40000gn/T/playwright_chromiumdev_profile-KMydzS --remote-debugging-pipe --no-startup-window\n<launched> pid=74871\n[pid=74871][err] Received signal 11 SEGV_ACCERR 000100000008\n[pid=74871][err]  [0x00012df424c4]\n[pid=74871][err]  [0x00012df36cc4]\n[pid=74871][err]  [0x00012df42414]\n[pid=74871][err]  [0x000192bef744]\n[pid=74871][err]  [0x0001a63022dc]\n[pid=74871][err]  [0x0001a619cde8]\n[pid=74871][err]  [0x0001a5ea25a8]\n[pid=74871][err]  [0x0001a5ea3114]\n[pid=74871][err]  [0x000194aa3aa8]\n[pid=74871][err]  [0x000194aa4818]\n[pid=74871][err]  [0x000197e1ebbc]\n[pid=74871][err]  [0x000192a42ad4]\n[pid=74871][err]  [0x000192a2ba60]\n[pid=74871][err]  [0x000197e1df20]\n[pid=74871][err]  [0x00019707c4c4]\n[pid=74871][err]  [0x0001978ba64c]\n[pid=74871][err]  [0x0001970900cc]\n[pid=74871][err]  [0x000197189b60]\n[pid=74871][err]  [0x00019708f68c]\n[pid=74871][err]  [0x00012df4b278]\n[pid=74871][err]  [0x00012df49d10]\n[pid=74871][err]  [0x00012df032e8]\n[pid=74871][err]  [0x00012ded3488]\n[pid=74871][err]  [0x00012c06cbd0]\n[pid=74871][err]  [0x00012c06e39c]\n[pid=74871][err]  [0x00013382c048]\n[pid=74871][err]  [0x00012d388c0c]\n[pid=74871][err]  [0x00012d38a124]\n[pid=74871][err]  [0x00012d389c48]\n[pid=74871][err]  [0x00012d38824c]\n[pid=74871][err]  [0x00012d388640]\n[pid=74871][err]  [0x00013381d0cc]\n[pid=74871][err]  [0x000129e08d20]\n[pid=74871][err]  [0x0001048bc938]\n[pid=74871][err]  [0x00019281dd54]\n[pid=74871][err] [end of stack trace]",
+    "timestamp": "2026-01-27T14:42:20.841904"
+  },
+  "elevenlabs": {
+    "status": "failed: Target page, context or browser has been closed\nBrowser logs:\n\n<launching> /Users/aref/Library/Caches/ms-playwright/chromium-1097/chrome-mac/Chromium.app/Contents/MacOS/Chromium --disable-field-trial-config --disable-background-networking --enable-features=NetworkService,NetworkServiceInProcess --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=ImprovedCookieControls,LazyFrameLoading,GlobalMediaControls,DestroyProfileOnBrowserClose,MediaRouter,DialMediaRouteProvider,AcceptCHFrame,AutoExpandDetailsElement,CertificateTransparencyComponentUpdater,AvoidUnnecessaryBeforeUnloadCheckSync,Translate,HttpsUpgrades,PaintHolding --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --enable-automation --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --enable-use-zoom-for-dsf=false --use-angle --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --user-data-dir=/var/folders/29/177lnn0j6qz7lsz0_lkgyrp40000gn/T/playwright_chromiumdev_profile-B5RI6y --remote-debugging-pipe --no-startup-window\n<launched> pid=74888\n[pid=74888][err] Received signal 11 SEGV_ACCERR 000100000008\n[pid=74888][err]  [0x00011d0fe4c4]\n[pid=74888][err]  [0x00011d0f2cc4]\n[pid=74888][err]  [0x00011d0fe414]\n[pid=74888][err]  [0x000192bef744]\n[pid=74888][err]  [0x0001a63022dc]\n[pid=74888][err]  [0x0001a619cde8]\n[pid=74888][err]  [0x0001a5ea25a8]\n[pid=74888][err]  [0x0001a5ea3114]\n[pid=74888][err]  [0x000194aa3aa8]\n[pid=74888][err]  [0x000194aa4818]\n[pid=74888][err]  [0x000197e1ebbc]\n[pid=74888][err]  [0x000192a42ad4]\n[pid=74888][err]  [0x000192a2ba60]\n[pid=74888][err]  [0x000197e1df20]\n[pid=74888][err]  [0x00019707c4c4]\n[pid=74888][err]  [0x0001978ba64c]\n[pid=74888][err]  [0x0001970900cc]\n[pid=74888][err]  [0x000197189b60]\n[pid=74888][err]  [0x00019708f68c]\n[pid=74888][err]  [0x00011d107278]\n[pid=74888][err]  [0x00011d105d10]\n[pid=74888][err]  [0x00011d0bf2e8]\n[pid=74888][err]  [0x00011d08f488]\n[pid=74888][err]  [0x00011b228bd0]\n[pid=74888][err]  [0x00011b22a39c]\n[pid=74888][err]  [0x0001229e8048]\n[pid=74888][err]  [0x00011c544c0c]\n[pid=74888][err]  [0x00011c546124]\n[pid=74888][err]  [0x00011c545c48]\n[pid=74888][err]  [0x00011c54424c]\n[pid=74888][err]  [0x00011c544640]\n[pid=74888][err]  [0x0001229d90cc]\n[pid=74888][err]  [0x000118fc4d20]\n[pid=74888][err]  [0x000102048938]\n[pid=74888][err]  [0x00019281dd54]\n[pid=74888][err] [end of stack trace]",
+    "timestamp": "2026-01-27T14:42:21.082666"
+  }
+}

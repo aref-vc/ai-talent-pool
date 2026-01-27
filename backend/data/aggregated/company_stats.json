@@ -1,0 +1,62 @@
+[
+  {
+    "id": "synthesia",
+    "job_count": 68,
+    "top_skills": [
+      "Datadog",
+      "Go",
+      "Notion",
+      "Python",
+      "Computer Vision"
+    ]
+  },
+  {
+    "id": "cursor",
+    "job_count": 62,
+    "top_skills": []
+  },
+  {
+    "id": "anthropic",
+    "job_count": 360,
+    "top_skills": [
+      "Python",
+      "Go",
+      "LLM",
+      "GCP",
+      "AWS"
+    ]
+  },
+  {
+    "id": "lovable",
+    "job_count": 61,
+    "top_skills": [
+      "Go",
+      "GCP",
+      "Rust",
+      "AWS",
+      "Terraform"
+    ]
+  },
+  {
+    "id": "xai",
+    "job_count": 275,
+    "top_skills": [
+      "Python",
+      "Computer Vision",
+      "Rust",
+      "Kubernetes",
+      "Go"
+    ]
+  },
+  {
+    "id": "deepmind",
+    "job_count": 125,
+    "top_skills": [
+      "Python",
+      "LLM",
+      "Reinforcement Learning",
+      "Go",
+      "PyTorch"
+    ]
+  }
+]
