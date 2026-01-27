@@ -27,6 +27,17 @@
     ]
   },
   {
+    "id": "openai",
+    "job_count": 477,
+    "top_skills": [
+      "Go",
+      "Python",
+      "JavaScript",
+      "Kubernetes",
+      "Azure"
+    ]
+  },
+  {
     "id": "lovable",
     "job_count": 61,
     "top_skills": [
@@ -57,6 +68,17 @@
       "Reinforcement Learning",
       "Go",
       "PyTorch"
+    ]
+  },
+  {
+    "id": "elevenlabs",
+    "job_count": 91,
+    "top_skills": [
+      "C",
+      "Python",
+      "Go",
+      "Git",
+      "LLM"
     ]
   }
 ]

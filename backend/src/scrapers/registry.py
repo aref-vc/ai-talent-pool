@@ -2,7 +2,6 @@ from .base import BaseScraper
 from .greenhouse import GreenhouseScraper
 from .ashby import AshbyScraper
 from .cursor import CursorScraper
-from .playwright_scraper import PlaywrightScraper
 
 
 SCRAPER_CONFIG = {
@@ -37,14 +36,14 @@ SCRAPER_CONFIG = {
         "url": "https://cursor.com/careers",
     },
     "openai": {
-        "class": PlaywrightScraper,
+        "class": AshbyScraper,
         "name": "OpenAI",
-        "url": "https://openai.com/careers/search/",
+        "url": "https://jobs.ashbyhq.com/openai",
     },
     "elevenlabs": {
-        "class": PlaywrightScraper,
+        "class": AshbyScraper,
         "name": "ElevenLabs",
-        "url": "https://elevenlabs.io/careers",
+        "url": "https://jobs.ashbyhq.com/elevenlabs",
     },
 }
 
