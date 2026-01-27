@@ -9,7 +9,49 @@ def _clean_job_text(text: str) -> str:
     # Remove URLs (they contain tool names but aren't requirements)
     cleaned = re.sub(r'https?://[^\s<>"]+', ' ', text)
     cleaned = re.sub(r'href="[^"]*"', ' ', cleaned)
+    # Remove HTML tags
+    cleaned = re.sub(r'<[^>]+>', ' ', cleaned)
     return cleaned.lower()
+
+
+# Pre-compile word boundary patterns for all aliases
+_SKILL_PATTERNS = {}
+for alias, info in SKILL_ALIASES.items():
+    # Use word boundaries to avoid partial matches (e.g., "aws" in "laws")
+    pattern = r'\b' + re.escape(alias) + r'\b'
+    _SKILL_PATTERNS[alias] = (re.compile(pattern, re.IGNORECASE), info)
+
+_TOOL_PATTERNS = {}
+for alias, info in TOOL_ALIASES.items():
+    pattern = r'\b' + re.escape(alias) + r'\b'
+    _TOOL_PATTERNS[alias] = (re.compile(pattern, re.IGNORECASE), info)
+
+
+def _match_skills(text: str) -> set[str]:
+    """Match skills in text using word boundaries."""
+    found = set()
+    for alias, (pattern, info) in _SKILL_PATTERNS.items():
+        if pattern.search(text):
+            found.add(info["name"])
+    return found
+
+
+def _match_tools(text: str) -> set[str]:
+    """Match tools in text using word boundaries."""
+    found = set()
+    for alias, (pattern, info) in _TOOL_PATTERNS.items():
+        if pattern.search(text):
+            found.add(info["name"])
+    return found
+
+
+def _match_tools_by_category(text: str) -> dict[str, set[str]]:
+    """Match tools in text, grouped by category."""
+    found = defaultdict(set)
+    for alias, (pattern, info) in _TOOL_PATTERNS.items():
+        if pattern.search(text):
+            found[info["category"]].add(info["name"])
+    return dict(found)
 
 
 class AnalysisService:
@@ -187,8 +229,9 @@ class AnalysisService:
 
         for job in jobs:
             text = _clean_job_text(f"{job.get('title', '')} {job.get('description', '')}")
-            for alias, info in TOOL_ALIASES.items():
-                if alias in text:
+            # Use word boundary matching
+            for alias, (pattern, info) in _TOOL_PATTERNS.items():
+                if pattern.search(text):
                     category_tools[info["category"]][info["name"]] += 1
 
         result = []
@@ -215,8 +258,9 @@ class AnalysisService:
         for job in jobs:
             company = job["company"]
             text = _clean_job_text(f"{job.get('title', '')} {job.get('description', '')}")
-            for alias, info in TOOL_ALIASES.items():
-                if alias in text:
+            # Use word boundary matching
+            for alias, (pattern, info) in _TOOL_PATTERNS.items():
+                if pattern.search(text):
                     company_tools[company][info["category"]][info["name"]] += 1
 
         result = []
@@ -245,10 +289,11 @@ class AnalysisService:
         for job in jobs:
             company = job["company"]
             text = _clean_job_text(f"{job.get('title', '')} {job.get('description', '')}")
-            for alias, info in TOOL_ALIASES.items():
+            # Use word boundary matching
+            for alias, (pattern, info) in _TOOL_PATTERNS.items():
                 if category and info["category"] != category:
                     continue
-                if alias in text:
+                if pattern.search(text):
                     matrix[info["name"]][company] += 1
 
         result = []
