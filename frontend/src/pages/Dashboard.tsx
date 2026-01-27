@@ -1,5 +1,4 @@
 import { useMemo } from 'react';
-import { Header } from '../components/layout/Header';
 import { Card } from '../components/common/Card';
 import { StatCard } from '../components/common/StatCard';
 import { Spinner } from '../components/common/Spinner';
@@ -54,8 +53,6 @@ export function Dashboard() {
 
   return (
     <div>
-      <Header title="AI Talent Pool Analysis" subtitle="Job market insights from top AI companies" />
-
       {/* Stats Row */}
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: '1rem', marginBottom: '1.5rem' }}>
         <StatCard value={overview?.total_jobs || 0} label="Total Jobs" />

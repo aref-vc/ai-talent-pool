@@ -1,6 +1,5 @@
 import { useState, useMemo } from 'react';
 import { Link } from 'react-router-dom';
-import { Header } from '../components/layout/Header';
 import { Card } from '../components/common/Card';
 import { Badge } from '../components/common/Badge';
 import { Spinner } from '../components/common/Spinner';
@@ -32,8 +31,6 @@ export function Jobs() {
 
   return (
     <div>
-      <Header title="Jobs" subtitle={`${filteredJobs.length} open positions across ${companies?.length || 8} companies`} />
-
       {/* Filters */}
       <Card style={{ marginBottom: '1.5rem' }}>
         <div style={{ display: 'flex', gap: '1rem', alignItems: 'center' }}>

@@ -1,5 +1,4 @@
 import { useMemo } from 'react';
-import { Header } from '../components/layout/Header';
 import { Card } from '../components/common/Card';
 import { Spinner } from '../components/common/Spinner';
 import { TreemapChart } from '../components/charts/TreemapChart';
@@ -43,8 +42,6 @@ export function Skills() {
 
   return (
     <div>
-      <Header title="Skills Analysis" subtitle="Most in-demand skills across AI companies" />
-
       <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1.5rem', marginBottom: '1.5rem' }}>
         {/* Top Skills Bar Chart */}
         <Card>

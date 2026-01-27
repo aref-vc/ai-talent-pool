@@ -1,5 +1,4 @@
 import { useParams, Link } from 'react-router-dom';
-import { Header } from '../components/layout/Header';
 import { Card } from '../components/common/Card';
 import { Badge } from '../components/common/Badge';
 import { Spinner } from '../components/common/Spinner';
@@ -34,11 +33,15 @@ export function JobDetail() {
 
   return (
     <div>
-      <Link to="/jobs" style={{ color: 'var(--text-secondary)', fontSize: '0.875rem', marginBottom: '1rem', display: 'inline-block' }}>
-        ← Back to Jobs
+      <Link to="/jobs" style={{ color: 'var(--text-secondary)', fontSize: '0.875rem', marginBottom: '1rem', display: 'inline-flex', alignItems: 'center', gap: '0.25rem' }}>
+        <span className="material-symbols-rounded" style={{ fontSize: '16px' }}>arrow_back</span>
+        Back to Jobs
       </Link>
 
-      <Header title={job.title} subtitle={`${job.company} · ${job.location}`} />
+      <div style={{ marginBottom: '1.5rem' }}>
+        <h1 style={{ fontSize: '1.5rem', fontWeight: 700, marginBottom: '0.25rem' }}>{job.title}</h1>
+        <p style={{ color: 'var(--text-secondary)' }}>{job.company} - {job.location}</p>
+      </div>
 
       <div style={{ display: 'grid', gridTemplateColumns: '2fr 1fr', gap: '1.5rem' }}>
         {/* Main Content */}

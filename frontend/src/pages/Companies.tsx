@@ -1,4 +1,3 @@
-import { Header } from '../components/layout/Header';
 import { Card } from '../components/common/Card';
 import { Badge } from '../components/common/Badge';
 import { Spinner } from '../components/common/Spinner';
@@ -20,8 +19,6 @@ export function Companies() {
 
   return (
     <div>
-      <Header title="Companies" subtitle="AI companies and their hiring patterns" />
-
       {/* Company Cards */}
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '1rem', marginBottom: '1.5rem' }}>
         {companies?.map(company => (
