@@ -95,7 +95,7 @@ export function Jobs() {
                     <Badge key={skill}>{skill}</Badge>
                   ))}
                   {job.skills.length > 5 && (
-                    <Badge variant="default">+{job.skills.length - 5}</Badge>
+                    <Badge variant="default">{`+${job.skills.length - 5}`}</Badge>
                   )}
                 </div>
               </div>

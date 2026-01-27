@@ -1,9 +1,10 @@
 import { useEffect, useRef } from 'react';
 import * as d3 from 'd3';
 
-interface TreemapData {
+export interface TreemapData {
   name: string;
-  children?: { name: string; value: number }[];
+  value?: number;
+  children?: TreemapData[];
 }
 
 interface TreemapChartProps {
