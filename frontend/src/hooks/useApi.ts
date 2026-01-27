@@ -1,4 +1,4 @@
-import { useState, useEffect, useRef } from 'react';
+import { useState, useEffect } from 'react';
 
 interface UseApiState<T> {
   data: T | null;
@@ -7,30 +7,46 @@ interface UseApiState<T> {
   refetch: () => void;
 }
 
-export function useApi<T>(fetcher: () => Promise<T>, deps: unknown[] = []): UseApiState<T> {
+export function useApi<T>(
+  fetcher: () => Promise<T>,
+  deps: unknown[] = []
+): UseApiState<T> {
   const [data, setData] = useState<T | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<Error | null>(null);
-  const fetcherRef = useRef(fetcher);
-  fetcherRef.current = fetcher;
+  const [trigger, setTrigger] = useState(0);
 
-  const fetchData = async () => {
-    setLoading(true);
-    setError(null);
-    try {
-      const result = await fetcherRef.current();
-      setData(result);
-    } catch (e) {
-      setError(e instanceof Error ? e : new Error('Unknown error'));
-    } finally {
-      setLoading(false);
-    }
-  };
+  const depsKey = JSON.stringify(deps);
 
   useEffect(() => {
-    fetchData();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, deps);
+    let cancelled = false;
 
-  return { data, loading, error, refetch: fetchData };
+    const fetchData = async () => {
+      setLoading(true);
+      setError(null);
+      try {
+        const result = await fetcher();
+        if (!cancelled) {
+          setData(result);
+          setLoading(false);
+        }
+      } catch (e) {
+        if (!cancelled) {
+          setError(e instanceof Error ? e : new Error('Unknown error'));
+          setLoading(false);
+        }
+      }
+    };
+
+    fetchData();
+
+    return () => {
+      cancelled = true;
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [depsKey, trigger]);
+
+  const refetch = () => setTrigger(t => t + 1);
+
+  return { data, loading, error, refetch };
 }
