@@ -1,0 +1,87 @@
+SKILL_TAXONOMY = {
+    "languages": {
+        "Python": ["python", "py"],
+        "JavaScript": ["javascript", "js", "node.js", "nodejs"],
+        "TypeScript": ["typescript", "ts"],
+        "Go": ["golang", "go"],
+        "Rust": ["rust"],
+        "C++": ["c++", "cpp"],
+        "Java": ["java"],
+        "Scala": ["scala"],
+        "Ruby": ["ruby"],
+        "C": ["c language", " c "],
+    },
+    "ml_frameworks": {
+        "PyTorch": ["pytorch", "torch"],
+        "TensorFlow": ["tensorflow", "tf"],
+        "JAX": ["jax", "flax"],
+        "Keras": ["keras"],
+        "scikit-learn": ["scikit-learn", "sklearn"],
+        "Hugging Face": ["hugging face", "huggingface", "transformers"],
+        "ONNX": ["onnx"],
+        "MLflow": ["mlflow"],
+    },
+    "cloud_infra": {
+        "AWS": ["aws", "amazon web services", "s3", "ec2", "lambda"],
+        "GCP": ["gcp", "google cloud", "bigquery", "gce"],
+        "Azure": ["azure", "microsoft azure"],
+        "Kubernetes": ["kubernetes", "k8s"],
+        "Docker": ["docker", "containerization"],
+        "Terraform": ["terraform"],
+        "Ansible": ["ansible"],
+        "Linux": ["linux", "ubuntu", "debian"],
+    },
+    "databases": {
+        "PostgreSQL": ["postgresql", "postgres", "psql"],
+        "MongoDB": ["mongodb", "mongo"],
+        "Redis": ["redis"],
+        "Elasticsearch": ["elasticsearch", "elastic"],
+        "Snowflake": ["snowflake"],
+        "MySQL": ["mysql"],
+        "DynamoDB": ["dynamodb"],
+        "Cassandra": ["cassandra"],
+        "Neo4j": ["neo4j"],
+    },
+    "tools": {
+        "Git": ["git", "github", "gitlab"],
+        "Jira": ["jira"],
+        "Slack": ["slack"],
+        "Notion": ["notion"],
+        "Linear": ["linear"],
+        "Figma": ["figma"],
+        "VS Code": ["vscode", "vs code"],
+        "Datadog": ["datadog"],
+        "Grafana": ["grafana"],
+    },
+    "ai_concepts": {
+        "LLM": ["llm", "large language model", "language model"],
+        "NLP": ["nlp", "natural language processing"],
+        "Computer Vision": ["computer vision", "cv", "image recognition"],
+        "Reinforcement Learning": ["reinforcement learning", "rl", "rlhf"],
+        "RAG": ["rag", "retrieval augmented", "retrieval-augmented"],
+        "Fine-tuning": ["fine-tuning", "fine tuning", "finetuning"],
+        "Embeddings": ["embeddings", "vector embeddings"],
+        "Prompt Engineering": ["prompt engineering", "prompting"],
+        "Transformers": ["transformer", "attention mechanism"],
+        "Diffusion Models": ["diffusion", "stable diffusion"],
+        "Speech Recognition": ["speech recognition", "asr", "speech-to-text"],
+        "Text-to-Speech": ["text-to-speech", "tts", "speech synthesis"],
+    },
+    "frameworks": {
+        "React": ["react", "reactjs"],
+        "Next.js": ["next.js", "nextjs"],
+        "FastAPI": ["fastapi"],
+        "Django": ["django"],
+        "Flask": ["flask"],
+        "Express": ["express", "express.js"],
+        "Vue": ["vue", "vuejs"],
+        "Angular": ["angular"],
+    },
+}
+
+# Flatten for quick lookup
+SKILL_ALIASES = {}
+for category, skills in SKILL_TAXONOMY.items():
+    for skill_name, aliases in skills.items():
+        for alias in aliases:
+            SKILL_ALIASES[alias.lower()] = {"name": skill_name, "category": category}
