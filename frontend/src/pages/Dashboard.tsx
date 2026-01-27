@@ -10,14 +10,20 @@ import { api } from '../services/api';
 
 export function Dashboard() {
   const { data: overview, loading: overviewLoading } = useApi(() => api.getOverview(), []);
-  const { data: discoveredTools, loading: toolsLoading } = useApi(() => api.getDiscoveredTools(3, 50), []);
+  const { data: skills, loading: skillsLoading } = useApi(() => api.getAnalyticsSkills(3, 15), []);
+  const { data: tools, loading: toolsLoading } = useApi(() => api.getAnalyticsTools(3, 15), []);
   const { data: departments, loading: deptsLoading } = useApi(() => api.getByDepartment(), []);
   const { data: companyAnalytics } = useApi(() => api.getByCompany(), []);
 
+  const topSkillsData = useMemo(() => {
+    if (!skills) return [];
+    return skills.slice(0, 10).map(s => ({ name: s.name, value: s.percentage }));
+  }, [skills]);
+
   const topToolsData = useMemo(() => {
-    if (!discoveredTools) return [];
-    return discoveredTools.slice(0, 12).map(t => ({ name: t.name, value: t.percentage }));
-  }, [discoveredTools]);
+    if (!tools) return [];
+    return tools.slice(0, 10).map(t => ({ name: t.name, value: t.percentage }));
+  }, [tools]);
 
   const deptData = useMemo(() => {
     if (!departments) return [];
@@ -41,7 +47,7 @@ export function Dashboard() {
     };
   }, [companyAnalytics]);
 
-  const loading = overviewLoading || toolsLoading || deptsLoading;
+  const loading = overviewLoading || skillsLoading || toolsLoading || deptsLoading;
 
   if (loading) {
     return (
@@ -57,49 +63,41 @@ export function Dashboard() {
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: '1rem', marginBottom: '1.5rem' }}>
         <StatCard value={overview?.total_jobs || 0} label="Total Jobs" />
         <StatCard value={overview?.total_companies || 8} label="Companies" />
-        <StatCard value={discoveredTools?.length || 0} label="Tools Discovered" />
-        <StatCard value={`${overview?.remote_percentage || 0}%`} label="Remote Roles" />
+        <StatCard value={skills?.length || 0} label="Skills" />
+        <StatCard value={tools?.length || 0} label="Tools" />
       </div>
 
-      {/* Charts Row 1 */}
+      {/* Charts Row 1: Skills & Tools */}
       <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1.5rem', marginBottom: '1.5rem' }}>
         <Card>
-          <h3 style={{ marginBottom: '1rem', fontSize: '1rem', fontWeight: 600 }}>Tools & Technologies</h3>
-          <BarChart data={topToolsData} width={480} height={360} />
+          <h3 style={{ marginBottom: '1rem', fontSize: '0.875rem', fontWeight: 600, color: 'var(--text-secondary)', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
+            Top Skills
+          </h3>
+          <BarChart data={topSkillsData} width={440} height={320} />
         </Card>
         <Card>
-          <h3 style={{ marginBottom: '1rem', fontSize: '1rem', fontWeight: 600 }}>Company Comparison</h3>
-          {radarData.data.length > 0 && (
-            <RadarChart data={radarData.data} labels={radarData.labels} width={360} height={320} />
-          )}
+          <h3 style={{ marginBottom: '1rem', fontSize: '0.875rem', fontWeight: 600, color: 'var(--text-secondary)', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
+            Top Tools
+          </h3>
+          <BarChart data={topToolsData} width={440} height={320} />
         </Card>
       </div>
 
-      {/* Charts Row 2 */}
+      {/* Charts Row 2: Company & Department */}
       <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1.5rem' }}>
         <Card>
-          <h3 style={{ marginBottom: '1rem', fontSize: '1rem', fontWeight: 600 }}>Jobs by Department</h3>
-          <DonutChart data={deptData} width={200} height={200} />
+          <h3 style={{ marginBottom: '1rem', fontSize: '0.875rem', fontWeight: 600, color: 'var(--text-secondary)', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
+            Company Comparison
+          </h3>
+          {radarData.data.length > 0 && (
+            <RadarChart data={radarData.data} labels={radarData.labels} width={340} height={300} />
+          )}
         </Card>
         <Card>
-          <h3 style={{ marginBottom: '1rem', fontSize: '1rem', fontWeight: 600 }}>Quick Actions</h3>
-          <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem' }}>
-            <button
-              onClick={() => api.runScraper()}
-              style={{
-                padding: '0.75rem 1rem',
-                background: 'var(--accent-gradient)',
-                color: 'white',
-                borderRadius: 'var(--border-radius-sm)',
-                fontWeight: 500,
-              }}
-            >
-              Run Full Scrape
-            </button>
-            <p style={{ color: 'var(--text-muted)', fontSize: '0.875rem' }}>
-              Last scrape updates all 8 company job boards and refreshes skill analytics.
-            </p>
-          </div>
+          <h3 style={{ marginBottom: '1rem', fontSize: '0.875rem', fontWeight: 600, color: 'var(--text-secondary)', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
+            Jobs by Department
+          </h3>
+          <DonutChart data={deptData} width={200} height={200} />
         </Card>
       </div>
     </div>

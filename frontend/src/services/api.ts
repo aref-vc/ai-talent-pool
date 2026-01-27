@@ -37,10 +37,14 @@ export const api = {
   getByCompany: () => fetchJson<CompanyAnalytics[]>('/analytics/by-company'),
   getByDepartment: () => fetchJson<DepartmentAnalytics[]>('/analytics/by-department'),
   getSkillMatrix: () => fetchJson<SkillMatrixEntry[]>('/analytics/skill-matrix'),
+  // Separated skills and tools
+  getAnalyticsSkills: (minCount = 3, limit = 50) =>
+    fetchJson<DiscoveredTool[]>(`/analytics/skills?min_count=${minCount}&limit=${limit}`),
+  getAnalyticsTools: (minCount = 3, limit = 50) =>
+    fetchJson<DiscoveredTool[]>(`/analytics/tools?min_count=${minCount}&limit=${limit}`),
+  // Legacy combined endpoint
   getDiscoveredTools: (minCount = 3, limit = 100) =>
     fetchJson<DiscoveredTool[]>(`/analytics/discovered-tools?min_count=${minCount}&limit=${limit}`),
-  getDiscoveredToolsByCompany: (minCount = 2) =>
-    fetchJson<Record<string, { name: string; count: number; is_known: boolean }[]>>(`/analytics/discovered-tools/by-company?min_count=${minCount}`),
 
   // Scraper
   runScraper: () => fetch(`${API_BASE}/scraper/run`, { method: 'POST' }),

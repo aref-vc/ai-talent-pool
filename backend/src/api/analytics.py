@@ -17,30 +17,30 @@ analysis = AnalysisService()
 storage = StorageService()
 text_analyzer = TextAnalyzer()
 
-# Cache file path
+# Cache file paths
 CACHE_DIR = os.path.join(os.path.dirname(__file__), "../../data/aggregated")
+SKILLS_CACHE_FILE = os.path.join(CACHE_DIR, "discovered_skills.json")
 TOOLS_CACHE_FILE = os.path.join(CACHE_DIR, "discovered_tools.json")
 
 
-def _load_tools_cache():
-    """Load cached discovered tools if available."""
-    if os.path.exists(TOOLS_CACHE_FILE):
-        with open(TOOLS_CACHE_FILE, "r") as f:
+def _load_cache(filepath):
+    """Load cached data if available."""
+    if os.path.exists(filepath):
+        with open(filepath, "r") as f:
             return json.load(f)
     return None
 
 
-def _save_tools_cache(data):
-    """Save discovered tools to cache."""
+def _save_cache(filepath, data):
+    """Save data to cache."""
     os.makedirs(CACHE_DIR, exist_ok=True)
-    with open(TOOLS_CACHE_FILE, "w") as f:
+    with open(filepath, "w") as f:
         json.dump(data, f, indent=2)
 
 
-def _compute_discovered_tools(min_count: int = 1):
-    """Compute discovered tools from all job descriptions."""
+def _get_job_texts():
+    """Get all job texts for analysis."""
     jobs = storage.get_all_jobs()
-
     texts = []
     for job in jobs:
         text_parts = [
@@ -49,14 +49,24 @@ def _compute_discovered_tools(min_count: int = 1):
             job.get("department", ""),
         ]
         texts.append(" ".join(text_parts))
+    return texts, len(jobs)
 
-    tools = text_analyzer.analyze_corpus(texts, min_count=min_count)
 
-    total_jobs = len(jobs) or 1
-    for tool in tools:
-        tool["percentage"] = round(tool["job_count"] / total_jobs * 100, 1)
+def _compute_and_cache():
+    """Compute skills and tools from job descriptions and cache results."""
+    texts, total_jobs = _get_job_texts()
 
-    return tools
+    # Get all items with min_count=1
+    all_items = text_analyzer.analyze_corpus(texts, min_count=1, item_type="all")
+
+    # Separate skills and tools
+    skills = [item for item in all_items if item["type"] == "skill"]
+    tools = [item for item in all_items if item["type"] == "tool"]
+
+    _save_cache(SKILLS_CACHE_FILE, skills)
+    _save_cache(TOOLS_CACHE_FILE, tools)
+
+    return skills, tools
 
 
 @router.get("/overview", response_model=AnalyticsOverview)
@@ -79,62 +89,76 @@ async def get_skill_matrix():
     return analysis.get_skill_matrix()
 
 
+@router.get("/skills")
+async def get_skills(
+    min_count: int = Query(default=3, description="Minimum job count to include"),
+    limit: int = Query(default=50, description="Max items to return"),
+):
+    """
+    Get technical skills (languages, frameworks, concepts) from job descriptions.
+    """
+    cached = _load_cache(SKILLS_CACHE_FILE)
+
+    if cached is None:
+        skills, _ = _compute_and_cache()
+        cached = skills
+
+    filtered = [s for s in cached if s["job_count"] >= min_count]
+    return filtered[:limit]
+
+
+@router.get("/tools")
+async def get_tools(
+    min_count: int = Query(default=3, description="Minimum job count to include"),
+    limit: int = Query(default=50, description="Max items to return"),
+):
+    """
+    Get SaaS tools (subscriptions, services) from job descriptions.
+    """
+    cached = _load_cache(TOOLS_CACHE_FILE)
+
+    if cached is None:
+        _, tools = _compute_and_cache()
+        cached = tools
+
+    filtered = [t for t in cached if t["job_count"] >= min_count]
+    return filtered[:limit]
+
+
 @router.get("/discovered-tools")
 async def get_discovered_tools(
     min_count: int = Query(default=3, description="Minimum mentions to include"),
     limit: int = Query(default=100, description="Max tools to return"),
 ):
     """
-    Get discovered tools/technologies from job descriptions.
-    Results are cached for fast retrieval.
+    Legacy endpoint - returns both skills and tools combined.
+    Use /skills and /tools for separated data.
     """
-    cached = _load_tools_cache()
+    skills = _load_cache(SKILLS_CACHE_FILE) or []
+    tools = _load_cache(TOOLS_CACHE_FILE) or []
 
-    if cached is None:
-        # Compute and cache with min_count=1 to get all tools
-        cached = _compute_discovered_tools(min_count=1)
-        _save_tools_cache(cached)
+    if not skills and not tools:
+        skills, tools = _compute_and_cache()
 
-    # Filter by min_count and limit
-    filtered = [t for t in cached if t["job_count"] >= min_count]
+    combined = skills + tools
+    combined.sort(key=lambda x: x["job_count"], reverse=True)
+    filtered = [item for item in combined if item["job_count"] >= min_count]
     return filtered[:limit]
 
 
-@router.get("/discovered-tools/by-company")
-async def get_discovered_tools_by_company(
-    min_count: int = Query(default=2, description="Minimum mentions per company"),
-):
-    """
-    Discover tools mentioned per company - shows what each company uses.
-    """
-    jobs = storage.get_all_jobs()
-
-    company_texts: dict[str, list[str]] = {}
-    for job in jobs:
-        company = job.get("company", "Unknown")
-        if company not in company_texts:
-            company_texts[company] = []
-
-        text_parts = [
-            job.get("title", ""),
-            job.get("description", ""),
-        ]
-        company_texts[company].append(" ".join(text_parts))
-
-    results = {}
-    for company, texts in company_texts.items():
-        tools = text_analyzer.analyze_corpus(texts, min_count=min_count)
-        results[company] = [
-            {"name": t["name"], "count": t["job_count"], "is_known": t["is_known"]}
-            for t in tools[:30]
-        ]
-
-    return results
+@router.post("/refresh")
+async def refresh_cache():
+    """Force refresh of skills and tools cache."""
+    skills, tools = _compute_and_cache()
+    return {
+        "status": "ok",
+        "skills_count": len(skills),
+        "tools_count": len(tools),
+    }
 
 
+# Keep legacy endpoint for backwards compatibility
 @router.post("/discovered-tools/refresh")
 async def refresh_discovered_tools():
-    """Force refresh of discovered tools cache."""
-    tools = _compute_discovered_tools(min_count=1)
-    _save_tools_cache(tools)
-    return {"status": "ok", "tools_count": len(tools)}
+    """Legacy endpoint - use /refresh instead."""
+    return await refresh_cache()
