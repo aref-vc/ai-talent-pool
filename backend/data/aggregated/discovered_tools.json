@@ -1,13 +1,5 @@
 [
   {
-    "name": "Asana",
-    "type": "tool",
-    "category": "project_management",
-    "total_mentions": 960,
-    "job_count": 479,
-    "percentage": 31.5
-  },
-  {
     "name": "Harness",
     "type": "tool",
     "category": "ci_cd",
@@ -35,9 +27,9 @@
     "name": "OpenAI API",
     "type": "tool",
     "category": "ai_services",
-    "total_mentions": 80,
-    "job_count": 62,
-    "percentage": 4.1
+    "total_mentions": 76,
+    "job_count": 60,
+    "percentage": 3.9
   },
   {
     "name": "Azure",
@@ -51,17 +43,9 @@
     "name": "Salesforce",
     "type": "tool",
     "category": "crm_sales",
-    "total_mentions": 108,
+    "total_mentions": 107,
     "job_count": 48,
     "percentage": 3.2
-  },
-  {
-    "name": "Notion",
-    "type": "tool",
-    "category": "collaboration",
-    "total_mentions": 55,
-    "job_count": 37,
-    "percentage": 2.4
   },
   {
     "name": "Slack",
@@ -161,6 +145,14 @@
   },
   {
     "name": "Zoom",
+    "type": "tool",
+    "category": "collaboration",
+    "total_mentions": 18,
+    "job_count": 16,
+    "percentage": 1.1
+  },
+  {
+    "name": "Notion",
     "type": "tool",
     "category": "collaboration",
     "total_mentions": 18,
@@ -360,6 +352,14 @@
     "percentage": 0.2
   },
   {
+    "name": "Asana",
+    "type": "tool",
+    "category": "project_management",
+    "total_mentions": 3,
+    "job_count": 3,
+    "percentage": 0.2
+  },
+  {
     "name": "Fivetran",
     "type": "tool",
     "category": "data_platforms",
@@ -419,14 +419,6 @@
     "name": "Anthropic API",
     "type": "tool",
     "category": "ai_services",
-    "total_mentions": 5,
-    "job_count": 2,
-    "percentage": 0.1
-  },
-  {
-    "name": "Customer.io",
-    "type": "tool",
-    "category": "marketing",
     "total_mentions": 4,
     "job_count": 2,
     "percentage": 0.1
@@ -473,6 +465,14 @@
   },
   {
     "name": "Iterable",
+    "type": "tool",
+    "category": "marketing",
+    "total_mentions": 2,
+    "job_count": 2,
+    "percentage": 0.1
+  },
+  {
+    "name": "Customer.io",
     "type": "tool",
     "category": "marketing",
     "total_mentions": 2,

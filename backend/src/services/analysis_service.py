@@ -1,6 +1,15 @@
+import re
 from collections import Counter, defaultdict
 from .storage import StorageService
 from ..parsers.taxonomy import SKILL_TAXONOMY, TOOL_TAXONOMY, SKILL_ALIASES, TOOL_ALIASES
+
+
+def _clean_job_text(text: str) -> str:
+    """Remove URLs and other non-requirement content from job text."""
+    # Remove URLs (they contain tool names but aren't requirements)
+    cleaned = re.sub(r'https?://[^\s<>"]+', ' ', text)
+    cleaned = re.sub(r'href="[^"]*"', ' ', cleaned)
+    return cleaned.lower()
 
 
 class AnalysisService:
@@ -177,7 +186,7 @@ class AnalysisService:
         category_tools = defaultdict(Counter)
 
         for job in jobs:
-            text = f"{job.get('title', '')} {job.get('description', '')}".lower()
+            text = _clean_job_text(f"{job.get('title', '')} {job.get('description', '')}")
             for alias, info in TOOL_ALIASES.items():
                 if alias in text:
                     category_tools[info["category"]][info["name"]] += 1
@@ -205,7 +214,7 @@ class AnalysisService:
 
         for job in jobs:
             company = job["company"]
-            text = f"{job.get('title', '')} {job.get('description', '')}".lower()
+            text = _clean_job_text(f"{job.get('title', '')} {job.get('description', '')}")
             for alias, info in TOOL_ALIASES.items():
                 if alias in text:
                     company_tools[company][info["category"]][info["name"]] += 1
@@ -235,7 +244,7 @@ class AnalysisService:
 
         for job in jobs:
             company = job["company"]
-            text = f"{job.get('title', '')} {job.get('description', '')}".lower()
+            text = _clean_job_text(f"{job.get('title', '')} {job.get('description', '')}")
             for alias, info in TOOL_ALIASES.items():
                 if category and info["category"] != category:
                     continue

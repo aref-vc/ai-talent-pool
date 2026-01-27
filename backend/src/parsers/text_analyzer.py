@@ -25,6 +25,9 @@ BOILERPLATE_PATTERNS = [
     r"our total funding exceeds.*?(?:investors?|capital).*?(?:\.|$)",
     # About company sections
     r"about (?:synthesia|elevenlabs|cursor|lovable|the company).*?(?=\n\n|\n[A-Z]|responsibilities|requirements|qualifications|what you|about the role|the role|we are looking)",
+    # Form/application links (not tool requirements)
+    r'href="[^"]*(?:form\.asana\.com|asana\.com/form)[^"]*"',
+    r'form\.asana\.com[^\s<]*',
 ]
 
 # Generic terms to exclude
@@ -76,6 +79,12 @@ class TextAnalyzer:
     def _clean_text(self, text: str) -> str:
         """Remove boilerplate sections that mention tools in non-requirement context."""
         cleaned = text
+
+        # Remove URLs first (they contain tool names but aren't requirements)
+        cleaned = re.sub(r'https?://[^\s<>"]+', ' ', cleaned)
+        cleaned = re.sub(r'href="[^"]*"', ' ', cleaned)
+
+        # Remove boilerplate patterns
         for pattern in self.boilerplate_patterns:
             cleaned = pattern.sub(" ", cleaned)
         return cleaned

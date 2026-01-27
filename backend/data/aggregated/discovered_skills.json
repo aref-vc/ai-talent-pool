@@ -11,7 +11,7 @@
     "name": "Multimodal",
     "type": "skill",
     "category": "ai_concepts",
-    "total_mentions": 526,
+    "total_mentions": 521,
     "job_count": 419,
     "percentage": 27.6
   },
@@ -51,7 +51,7 @@
     "name": "JavaScript",
     "type": "skill",
     "category": "languages",
-    "total_mentions": 123,
+    "total_mentions": 121,
     "job_count": 96,
     "percentage": 6.3
   },
@@ -112,14 +112,6 @@
     "percentage": 3.8
   },
   {
-    "name": "GitHub",
-    "type": "skill",
-    "category": "version_control",
-    "total_mentions": 51,
-    "job_count": 48,
-    "percentage": 3.2
-  },
-  {
     "name": "Docker",
     "type": "skill",
     "category": "infrastructure",
@@ -140,6 +132,14 @@
     "type": "skill",
     "category": "ai_concepts",
     "total_mentions": 51,
+    "job_count": 42,
+    "percentage": 2.8
+  },
+  {
+    "name": "GitHub",
+    "type": "skill",
+    "category": "version_control",
+    "total_mentions": 44,
     "job_count": 42,
     "percentage": 2.8
   },
@@ -299,7 +299,7 @@
     "name": "Next.js",
     "type": "skill",
     "category": "web_frameworks",
-    "total_mentions": 15,
+    "total_mentions": 13,
     "job_count": 12,
     "percentage": 0.8
   },
