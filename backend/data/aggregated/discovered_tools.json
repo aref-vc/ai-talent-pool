@@ -3,9 +3,9 @@
     "name": "AWS",
     "type": "tool",
     "category": "cloud_platforms",
-    "total_mentions": 123,
-    "job_count": 97,
-    "percentage": 6.4
+    "total_mentions": 127,
+    "job_count": 99,
+    "percentage": 6.7
   },
   {
     "name": "GCP",
@@ -13,7 +13,15 @@
     "category": "cloud_platforms",
     "total_mentions": 124,
     "job_count": 91,
-    "percentage": 6.0
+    "percentage": 6.1
+  },
+  {
+    "name": "Azure",
+    "type": "tool",
+    "category": "cloud_platforms",
+    "total_mentions": 97,
+    "job_count": 60,
+    "percentage": 4.0
   },
   {
     "name": "OpenAI API",
@@ -21,31 +29,23 @@
     "category": "ai_services",
     "total_mentions": 76,
     "job_count": 60,
-    "percentage": 3.9
-  },
-  {
-    "name": "Azure",
-    "type": "tool",
-    "category": "cloud_platforms",
-    "total_mentions": 95,
-    "job_count": 59,
-    "percentage": 3.9
+    "percentage": 4.0
   },
   {
     "name": "Salesforce",
     "type": "tool",
     "category": "crm_sales",
-    "total_mentions": 107,
-    "job_count": 48,
-    "percentage": 3.2
+    "total_mentions": 109,
+    "job_count": 49,
+    "percentage": 3.3
   },
   {
     "name": "Slack",
     "type": "tool",
     "category": "collaboration",
-    "total_mentions": 42,
-    "job_count": 35,
-    "percentage": 2.3
+    "total_mentions": 44,
+    "job_count": 36,
+    "percentage": 2.4
   },
   {
     "name": "Outreach",
@@ -53,7 +53,7 @@
     "category": "crm_sales",
     "total_mentions": 67,
     "job_count": 31,
-    "percentage": 2.0
+    "percentage": 2.1
   },
   {
     "name": "Grafana Cloud",
@@ -77,7 +77,7 @@
     "category": "analytics_bi",
     "total_mentions": 26,
     "job_count": 25,
-    "percentage": 1.6
+    "percentage": 1.7
   },
   {
     "name": "Looker",
@@ -96,20 +96,20 @@
     "percentage": 1.3
   },
   {
+    "name": "Figma",
+    "type": "tool",
+    "category": "design",
+    "total_mentions": 28,
+    "job_count": 19,
+    "percentage": 1.3
+  },
+  {
     "name": "Cloudflare",
     "type": "tool",
     "category": "cloud_hosting",
     "total_mentions": 19,
     "job_count": 19,
     "percentage": 1.3
-  },
-  {
-    "name": "Figma",
-    "type": "tool",
-    "category": "design",
-    "total_mentions": 26,
-    "job_count": 18,
-    "percentage": 1.2
   },
   {
     "name": "NetSuite",
@@ -200,6 +200,14 @@
     "percentage": 0.7
   },
   {
+    "name": "Databricks",
+    "type": "tool",
+    "category": "data_platforms",
+    "total_mentions": 12,
+    "job_count": 10,
+    "percentage": 0.7
+  },
+  {
     "name": "Gong",
     "type": "tool",
     "category": "crm_sales",
@@ -214,14 +222,6 @@
     "total_mentions": 10,
     "job_count": 10,
     "percentage": 0.7
-  },
-  {
-    "name": "Databricks",
-    "type": "tool",
-    "category": "data_platforms",
-    "total_mentions": 10,
-    "job_count": 9,
-    "percentage": 0.6
   },
   {
     "name": "ArgoCD",

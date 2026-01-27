@@ -3,9 +3,9 @@
     "name": "Python",
     "type": "skill",
     "category": "languages",
-    "total_mentions": 546,
-    "job_count": 438,
-    "percentage": 28.8
+    "total_mentions": 550,
+    "job_count": 440,
+    "percentage": 29.6
   },
   {
     "name": "Multimodal",
@@ -13,7 +13,7 @@
     "category": "ai_concepts",
     "total_mentions": 521,
     "job_count": 419,
-    "percentage": 27.6
+    "percentage": 28.2
   },
   {
     "name": "LLM",
@@ -21,7 +21,7 @@
     "category": "ai_concepts",
     "total_mentions": 232,
     "job_count": 171,
-    "percentage": 11.3
+    "percentage": 11.5
   },
   {
     "name": "Rust",
@@ -29,23 +29,23 @@
     "category": "languages",
     "total_mentions": 184,
     "job_count": 139,
-    "percentage": 9.2
+    "percentage": 9.3
   },
   {
     "name": "Kubernetes",
     "type": "skill",
     "category": "infrastructure",
-    "total_mentions": 184,
-    "job_count": 118,
-    "percentage": 7.8
+    "total_mentions": 188,
+    "job_count": 119,
+    "percentage": 8.0
   },
   {
     "name": "SQL",
     "type": "skill",
     "category": "languages",
-    "total_mentions": 130,
-    "job_count": 112,
-    "percentage": 7.4
+    "total_mentions": 134,
+    "job_count": 114,
+    "percentage": 7.7
   },
   {
     "name": "JavaScript",
@@ -53,23 +53,23 @@
     "category": "languages",
     "total_mentions": 121,
     "job_count": 96,
-    "percentage": 6.3
+    "percentage": 6.5
   },
   {
     "name": "React",
     "type": "skill",
     "category": "web_frameworks",
-    "total_mentions": 121,
-    "job_count": 91,
-    "percentage": 6.0
+    "total_mentions": 123,
+    "job_count": 92,
+    "percentage": 6.2
   },
   {
     "name": "TypeScript",
     "type": "skill",
     "category": "languages",
-    "total_mentions": 96,
-    "job_count": 76,
-    "percentage": 5.0
+    "total_mentions": 100,
+    "job_count": 78,
+    "percentage": 5.2
   },
   {
     "name": "Reinforcement Learning",
@@ -77,15 +77,15 @@
     "category": "ai_concepts",
     "total_mentions": 133,
     "job_count": 74,
-    "percentage": 4.9
+    "percentage": 5.0
   },
   {
     "name": "Terraform",
     "type": "skill",
     "category": "infrastructure",
-    "total_mentions": 82,
-    "job_count": 72,
-    "percentage": 4.7
+    "total_mentions": 86,
+    "job_count": 73,
+    "percentage": 4.9
   },
   {
     "name": "JAX",
@@ -93,7 +93,7 @@
     "category": "ml_frameworks",
     "total_mentions": 71,
     "job_count": 61,
-    "percentage": 4.0
+    "percentage": 4.1
   },
   {
     "name": "Fine-tuning",
@@ -101,7 +101,7 @@
     "category": "ai_concepts",
     "total_mentions": 93,
     "job_count": 60,
-    "percentage": 3.9
+    "percentage": 4.0
   },
   {
     "name": "PyTorch",
@@ -109,7 +109,15 @@
     "category": "ml_frameworks",
     "total_mentions": 62,
     "job_count": 58,
-    "percentage": 3.8
+    "percentage": 3.9
+  },
+  {
+    "name": "Linux",
+    "type": "skill",
+    "category": "infrastructure",
+    "total_mentions": 83,
+    "job_count": 50,
+    "percentage": 3.4
   },
   {
     "name": "Docker",
@@ -117,15 +125,7 @@
     "category": "infrastructure",
     "total_mentions": 65,
     "job_count": 47,
-    "percentage": 3.1
-  },
-  {
-    "name": "Linux",
-    "type": "skill",
-    "category": "infrastructure",
-    "total_mentions": 75,
-    "job_count": 46,
-    "percentage": 3.0
+    "percentage": 3.2
   },
   {
     "name": "Prompt Engineering",
@@ -171,9 +171,9 @@
     "name": "Apache Spark",
     "type": "skill",
     "category": "data_processing",
-    "total_mentions": 41,
-    "job_count": 31,
-    "percentage": 2.0
+    "total_mentions": 47,
+    "job_count": 32,
+    "percentage": 2.2
   },
   {
     "name": "TensorFlow",
@@ -181,7 +181,7 @@
     "category": "ml_frameworks",
     "total_mentions": 28,
     "job_count": 28,
-    "percentage": 1.8
+    "percentage": 1.9
   },
   {
     "name": "Bash",
@@ -256,11 +256,27 @@
     "percentage": 0.9
   },
   {
+    "name": "Apache Kafka",
+    "type": "skill",
+    "category": "data_processing",
+    "total_mentions": 19,
+    "job_count": 14,
+    "percentage": 0.9
+  },
+  {
     "name": "gRPC",
     "type": "skill",
     "category": "web_frameworks",
     "total_mentions": 19,
     "job_count": 14,
+    "percentage": 0.9
+  },
+  {
+    "name": "dbt",
+    "type": "skill",
+    "category": "data_processing",
+    "total_mentions": 24,
+    "job_count": 13,
     "percentage": 0.9
   },
   {
@@ -272,20 +288,12 @@
     "percentage": 0.9
   },
   {
-    "name": "Apache Kafka",
+    "name": "ClickHouse",
     "type": "skill",
-    "category": "data_processing",
-    "total_mentions": 17,
+    "category": "databases",
+    "total_mentions": 14,
     "job_count": 13,
     "percentage": 0.9
-  },
-  {
-    "name": "dbt",
-    "type": "skill",
-    "category": "data_processing",
-    "total_mentions": 22,
-    "job_count": 12,
-    "percentage": 0.8
   },
   {
     "name": "Apache Airflow",
@@ -304,12 +312,12 @@
     "percentage": 0.8
   },
   {
-    "name": "ClickHouse",
+    "name": "Ray",
     "type": "skill",
-    "category": "databases",
-    "total_mentions": 12,
-    "job_count": 12,
-    "percentage": 0.8
+    "category": "ml_frameworks",
+    "total_mentions": 17,
+    "job_count": 11,
+    "percentage": 0.7
   },
   {
     "name": "Scala",
@@ -317,14 +325,6 @@
     "category": "languages",
     "total_mentions": 11,
     "job_count": 11,
-    "percentage": 0.7
-  },
-  {
-    "name": "Ray",
-    "type": "skill",
-    "category": "ml_frameworks",
-    "total_mentions": 13,
-    "job_count": 10,
     "percentage": 0.7
   },
   {
@@ -416,6 +416,14 @@
     "percentage": 0.3
   },
   {
+    "name": "Apache Flink",
+    "type": "skill",
+    "category": "data_processing",
+    "total_mentions": 8,
+    "job_count": 4,
+    "percentage": 0.3
+  },
+  {
     "name": "Git",
     "type": "skill",
     "category": "version_control",
@@ -451,14 +459,6 @@
     "name": "Speech Recognition",
     "type": "skill",
     "category": "ai_concepts",
-    "total_mentions": 6,
-    "job_count": 3,
-    "percentage": 0.2
-  },
-  {
-    "name": "Apache Flink",
-    "type": "skill",
-    "category": "data_processing",
     "total_mentions": 6,
     "job_count": 3,
     "percentage": 0.2

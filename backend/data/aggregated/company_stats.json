@@ -12,8 +12,14 @@
   },
   {
     "id": "cursor",
-    "job_count": 62,
-    "top_skills": []
+    "job_count": 31,
+    "top_skills": [
+      "Linux",
+      "SQL",
+      "TypeScript",
+      "Python",
+      "dbt"
+    ]
   },
   {
     "id": "anthropic",
