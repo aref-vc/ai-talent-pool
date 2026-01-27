@@ -1,0 +1,35 @@
+export interface AnalyticsOverview {
+  total_jobs: number;
+  total_companies: number;
+  total_skills: number;
+  remote_percentage: number;
+}
+
+export interface Skill {
+  id: string;
+  name: string;
+  category: string;
+  count: number;
+  percentage: number;
+}
+
+export interface CompanyAnalytics {
+  company: string;
+  total_jobs: number;
+  research_jobs: number;
+  engineering_jobs: number;
+  remote_jobs: number;
+  senior_jobs: number;
+}
+
+export interface DepartmentAnalytics {
+  department: string;
+  count: number;
+  percentage: number;
+}
+
+export interface SkillMatrixEntry {
+  company: string;
+  skill: string;
+  count: number;
+}
