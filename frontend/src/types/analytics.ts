@@ -41,3 +41,27 @@ export interface DiscoveredTool {
   is_known: boolean;
   percentage: number;
 }
+
+export interface CompanyDepartments {
+  company: string;
+  total_jobs: number;
+  categories: { name: string; value: number }[];
+}
+
+export interface ToolCategory {
+  category: string;
+  display_name: string;
+  tools: { name: string; count: number }[];
+  total: number;
+}
+
+export interface CompanyTools {
+  company: string;
+  categories: ToolCategory[];
+}
+
+export interface ToolCompanyMatrix {
+  tool: string;
+  companies: Record<string, number>;
+  total: number;
+}

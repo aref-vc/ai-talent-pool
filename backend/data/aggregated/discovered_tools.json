@@ -1,11 +1,27 @@
 [
   {
+    "name": "OpenAI API",
+    "type": "tool",
+    "category": "ai_services",
+    "total_mentions": 1085,
+    "job_count": 499,
+    "percentage": 32.9
+  },
+  {
     "name": "Asana",
     "type": "tool",
     "category": "project_management",
     "total_mentions": 960,
     "job_count": 479,
     "percentage": 31.5
+  },
+  {
+    "name": "Claude API",
+    "type": "tool",
+    "category": "ai_services",
+    "total_mentions": 560,
+    "job_count": 152,
+    "percentage": 10.0
   },
   {
     "name": "Harness",
@@ -16,12 +32,36 @@
     "percentage": 9.2
   },
   {
+    "name": "AWS",
+    "type": "tool",
+    "category": "cloud_platforms",
+    "total_mentions": 123,
+    "job_count": 97,
+    "percentage": 6.4
+  },
+  {
+    "name": "GCP",
+    "type": "tool",
+    "category": "cloud_platforms",
+    "total_mentions": 124,
+    "job_count": 91,
+    "percentage": 6.0
+  },
+  {
     "name": "Stripe",
     "type": "tool",
     "category": "erp_finance",
     "total_mentions": 91,
     "job_count": 80,
     "percentage": 5.3
+  },
+  {
+    "name": "Gemini API",
+    "type": "tool",
+    "category": "ai_services",
+    "total_mentions": 288,
+    "job_count": 71,
+    "percentage": 4.7
   },
   {
     "name": "Datadog",
@@ -38,6 +78,14 @@
     "total_mentions": 69,
     "job_count": 68,
     "percentage": 4.5
+  },
+  {
+    "name": "Azure",
+    "type": "tool",
+    "category": "cloud_platforms",
+    "total_mentions": 95,
+    "job_count": 59,
+    "percentage": 3.9
   },
   {
     "name": "Salesforce",
@@ -101,6 +149,14 @@
     "category": "analytics_bi",
     "total_mentions": 23,
     "job_count": 20,
+    "percentage": 1.3
+  },
+  {
+    "name": "Codex",
+    "type": "tool",
+    "category": "ai_services",
+    "total_mentions": 96,
+    "job_count": 19,
     "percentage": 1.3
   },
   {
@@ -277,6 +333,14 @@
     "category": "design",
     "total_mentions": 5,
     "job_count": 5,
+    "percentage": 0.3
+  },
+  {
+    "name": "GitHub Copilot",
+    "type": "tool",
+    "category": "ai_services",
+    "total_mentions": 8,
+    "job_count": 4,
     "percentage": 0.3
   },
   {
@@ -480,6 +544,14 @@
     "percentage": 0.1
   },
   {
+    "name": "DALL-E",
+    "type": "tool",
+    "category": "ai_services",
+    "total_mentions": 1,
+    "job_count": 1,
+    "percentage": 0.1
+  },
+  {
     "name": "Braintree",
     "type": "tool",
     "category": "erp_finance",
@@ -491,6 +563,14 @@
     "name": "Discord",
     "type": "tool",
     "category": "collaboration",
+    "total_mentions": 1,
+    "job_count": 1,
+    "percentage": 0.1
+  },
+  {
+    "name": "Replicate",
+    "type": "tool",
+    "category": "ai_services",
     "total_mentions": 1,
     "job_count": 1,
     "percentage": 0.1

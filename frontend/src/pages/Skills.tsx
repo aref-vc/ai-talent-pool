@@ -55,10 +55,10 @@ export function Skills() {
           <TreemapChart data={treemapData} width={420} height={300} />
           <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', marginTop: '1rem' }}>
             {[
-              { cat: 'languages', label: 'Languages', color: '#00d4ff' },
-              { cat: 'ml_frameworks', label: 'ML Frameworks', color: '#7c3aed' },
-              { cat: 'cloud_infra', label: 'Cloud/Infra', color: '#10b981' },
-              { cat: 'ai_concepts', label: 'AI Concepts', color: '#6366f1' },
+              { cat: 'languages', label: 'Languages', color: '#BEFF00' },
+              { cat: 'ml_frameworks', label: 'ML Frameworks', color: '#00BAFE' },
+              { cat: 'cloud_infra', label: 'Cloud/Infra', color: '#00DE71' },
+              { cat: 'ai_concepts', label: 'AI Concepts', color: '#00BAFE' },
             ].map(item => (
               <div key={item.cat} style={{ display: 'flex', alignItems: 'center', gap: '0.25rem' }}>
                 <div style={{ width: 10, height: 10, borderRadius: 2, background: item.color }} />

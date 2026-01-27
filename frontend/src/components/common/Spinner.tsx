@@ -4,8 +4,8 @@ export function Spinner({ size = 24 }: { size?: number }) {
       style={{
         width: size,
         height: size,
-        border: '2px solid var(--border-color)',
-        borderTopColor: 'var(--accent-primary)',
+        border: '2px solid var(--border)',
+        borderTopColor: 'var(--lime)',
         borderRadius: '50%',
         animation: 'spin 0.8s linear infinite',
       }}

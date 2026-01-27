@@ -2,32 +2,69 @@
 @import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200');
 
 :root {
-  /* Electric Dark Theme */
-  --bg-primary: #0a0a0f;
-  --bg-secondary: #12121a;
-  --bg-tertiary: #1a1a24;
-  --bg-card: #16161e;
+  /* Electric Dark - Vibrant neon accents on dark background */
 
-  --accent-primary: #00d4ff;
-  --accent-secondary: #7c3aed;
-  --accent-gradient: linear-gradient(135deg, #00d4ff 0%, #7c3aed 100%);
+  /* Backgrounds */
+  --bg-main: #10100E;
+  --bg-main-rgb: 16, 16, 14;
+  --bg-elevated: #1A1A18;
+  --bg-elevated-rgb: 26, 26, 24;
+  --bg-accent: #242422;
+  --bg-accent-rgb: 36, 36, 34;
 
-  --text-primary: #ffffff;
-  --text-secondary: #a0a0b0;
-  --text-muted: #6b6b7b;
+  /* Legacy aliases for compatibility */
+  --bg-primary: var(--bg-main);
+  --bg-secondary: var(--bg-elevated);
+  --bg-tertiary: var(--bg-accent);
+  --bg-card: var(--bg-elevated);
 
-  --success: #10b981;
-  --warning: #f59e0b;
-  --error: #ef4444;
+  /* Text Colors */
+  --text-primary: #FFFFE3;
+  --text-primary-rgb: 255, 255, 227;
+  --text-secondary: #E6E6CE;
+  --text-secondary-rgb: 230, 230, 206;
+  --text-tertiary: #B3B3A3;
+  --text-tertiary-rgb: 179, 179, 163;
+  --text-muted: var(--text-tertiary);
 
-  --border-color: #2a2a3a;
+  /* UI Colors */
+  --lime: #BEFF00;
+  --lime-rgb: 190, 255, 0;
+  --cyan: #00BAFE;
+  --cyan-rgb: 0, 186, 254;
+  --amber: #FFC000;
+  --amber-rgb: 255, 192, 0;
+  --emerald: #00DE71;
+  --emerald-rgb: 0, 222, 113;
+  --coral: #F04E50;
+  --coral-rgb: 240, 78, 80;
+
+  /* Semantic aliases */
+  --accent-primary: var(--cyan);
+  --accent-secondary: var(--lime);
+  --accent-gradient: linear-gradient(135deg, var(--cyan) 0%, var(--lime) 100%);
+  --success: var(--emerald);
+  --warning: var(--amber);
+  --error: var(--coral);
+
+  /* Borders */
+  --border: #2A2A28;
+  --border-rgb: 42, 42, 40;
+  --border-light: #3A3A38;
+  --border-light-rgb: 58, 58, 56;
+  --border-color: var(--border);
+
+  /* Sizing */
   --border-radius: 12px;
   --border-radius-sm: 8px;
+  --border-radius-lg: 16px;
 
-  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.3);
-  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.4);
-  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.5);
+  /* Shadows */
+  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.6);
 
+  /* Typography */
   --font-sans: 'Urbanist', -apple-system, BlinkMacSystemFont, sans-serif;
   --font-mono: 'Berkeley Mono', 'JetBrains Mono', 'Fira Code', monospace;
 
@@ -46,14 +83,14 @@ html, body, #root {
 
 body {
   font-family: var(--font-sans);
-  background: var(--bg-primary);
+  background: var(--bg-main);
   color: var(--text-primary);
   line-height: 1.5;
   -webkit-font-smoothing: antialiased;
 }
 
 a {
-  color: var(--accent-primary);
+  color: var(--cyan);
   text-decoration: none;
 }
 
@@ -75,21 +112,27 @@ button {
 }
 
 ::-webkit-scrollbar-track {
-  background: var(--bg-secondary);
+  background: var(--bg-elevated);
 }
 
 ::-webkit-scrollbar-thumb {
-  background: var(--border-color);
+  background: var(--border-light);
   border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: var(--text-muted);
+  background: var(--text-tertiary);
 }
 
 /* Utility classes */
 .mono {
   font-family: var(--font-mono);
+}
+
+.truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .material-symbols-rounded {
@@ -108,8 +151,8 @@ button {
   font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 20;
 }
 
-.truncate {
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
+/* Selection */
+::selection {
+  background: rgba(var(--cyan-rgb), 0.3);
+  color: var(--text-primary);
 }

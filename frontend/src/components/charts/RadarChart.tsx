@@ -8,7 +8,8 @@ interface RadarChartProps {
   height?: number;
 }
 
-const COLORS = ['#00d4ff', '#7c3aed', '#10b981', '#f59e0b'];
+// Electric Dark palette
+const COLORS = ['#BEFF00', '#00BAFE', '#00DE71', '#FFC000'];
 
 export function RadarChart({ data, labels, width = 300, height = 300 }: RadarChartProps) {
   const svgRef = useRef<SVGSVGElement>(null);
@@ -74,7 +75,7 @@ export function RadarChart({ data, labels, width = 300, height = 300 }: RadarCha
   }, [data, labels, width, height]);
 
   return (
-    <div>
+    <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center' }}>
       <svg ref={svgRef} width={width} height={height} />
       <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', marginTop: '0.5rem' }}>
         {labels.map((label, i) => (

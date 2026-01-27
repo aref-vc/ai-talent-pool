@@ -7,7 +7,8 @@ interface DonutChartProps {
   height?: number;
 }
 
-const COLORS = ['#00d4ff', '#7c3aed', '#10b981', '#f59e0b', '#ef4444', '#6366f1', '#ec4899'];
+// Using the Electric Dark color palette
+const COLORS = ['#BEFF00', '#00BAFE', '#00DE71', '#FFC000', '#F04E50', '#B3B3A3'];
 
 export function DonutChart({ data, width = 250, height = 250 }: DonutChartProps) {
   const svgRef = useRef<SVGSVGElement>(null);
@@ -36,7 +37,7 @@ export function DonutChart({ data, width = 250, height = 250 }: DonutChartProps)
     arcs.append('path')
       .attr('d', arc)
       .attr('fill', (_, i) => COLORS[i % COLORS.length])
-      .attr('stroke', 'var(--bg-card)')
+      .attr('stroke', '#1A1A18')
       .attr('stroke-width', 2);
 
     // Center text
@@ -44,29 +45,29 @@ export function DonutChart({ data, width = 250, height = 250 }: DonutChartProps)
     g.append('text')
       .attr('text-anchor', 'middle')
       .attr('dy', '-0.25em')
-      .attr('fill', '#ffffff')
+      .attr('fill', '#FFFFE3')
       .attr('font-size', '1.5rem')
-      .attr('font-weight', '700')
-      .attr('font-family', 'var(--font-mono)')
+      .attr('font-weight', '600')
+      .attr('font-family', 'Berkeley Mono, JetBrains Mono, monospace')
       .text(total);
 
     g.append('text')
       .attr('text-anchor', 'middle')
       .attr('dy', '1.25em')
-      .attr('fill', '#a0a0b0')
+      .attr('fill', '#B3B3A3')
       .attr('font-size', '0.75rem')
       .text('Total');
   }, [data, width, height]);
 
   return (
-    <div style={{ display: 'flex', gap: '1rem', alignItems: 'center' }}>
+    <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '1rem' }}>
       <svg ref={svgRef} width={width} height={height} />
-      <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>
-        {data.slice(0, 5).map((d, i) => (
-          <div key={d.name} style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-            <div style={{ width: 12, height: 12, borderRadius: 2, background: COLORS[i % COLORS.length] }} />
-            <span style={{ fontSize: '0.875rem', color: 'var(--text-secondary)' }}>{d.name}</span>
-            <span className="mono" style={{ fontSize: '0.875rem', marginLeft: 'auto' }}>{d.value}</span>
+      <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', justifyContent: 'center' }}>
+        {data.slice(0, 6).map((d, i) => (
+          <div key={d.name} style={{ display: 'flex', alignItems: 'center', gap: '0.35rem' }}>
+            <div style={{ width: 10, height: 10, borderRadius: 2, background: COLORS[i % COLORS.length] }} />
+            <span style={{ fontSize: '0.75rem', color: 'var(--text-secondary)' }}>{d.name}</span>
+            <span className="mono" style={{ fontSize: '0.7rem', color: 'var(--text-tertiary)' }}>{d.value}</span>
           </div>
         ))}
       </div>

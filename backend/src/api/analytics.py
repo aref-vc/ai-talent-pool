@@ -89,6 +89,30 @@ async def get_skill_matrix():
     return analysis.get_skill_matrix()
 
 
+@router.get("/company-departments")
+async def get_company_departments():
+    """Get department breakdown per company for stacked bar chart."""
+    return analysis.get_company_departments()
+
+
+@router.get("/tools-by-category")
+async def get_tools_by_category():
+    """Get tools organized by category."""
+    return analysis.get_tools_by_category()
+
+
+@router.get("/tools-by-company")
+async def get_tools_by_company():
+    """Get tool usage breakdown per company."""
+    return analysis.get_tools_by_company()
+
+
+@router.get("/tool-company-matrix")
+async def get_tool_company_matrix(category: str = None):
+    """Get tool usage matrix across companies."""
+    return analysis.get_tool_company_matrix(category)
+
+
 @router.get("/skills")
 async def get_skills(
     min_count: int = Query(default=3, description="Minimum job count to include"),

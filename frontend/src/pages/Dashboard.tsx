@@ -1,10 +1,9 @@
-import { useMemo } from 'react';
 import { Card } from '../components/common/Card';
 import { StatCard } from '../components/common/StatCard';
 import { Spinner } from '../components/common/Spinner';
 import { BarChart } from '../components/charts/BarChart';
 import { DonutChart } from '../components/charts/DonutChart';
-import { RadarChart } from '../components/charts/RadarChart';
+import { StackedBarChart } from '../components/charts/StackedBarChart';
 import { useApi } from '../hooks/useApi';
 import { api } from '../services/api';
 
@@ -13,41 +12,13 @@ export function Dashboard() {
   const { data: skills, loading: skillsLoading } = useApi(() => api.getAnalyticsSkills(3, 15), []);
   const { data: tools, loading: toolsLoading } = useApi(() => api.getAnalyticsTools(3, 15), []);
   const { data: departments, loading: deptsLoading } = useApi(() => api.getByDepartment(), []);
-  const { data: companyAnalytics } = useApi(() => api.getByCompany(), []);
+  const { data: companyDepts, loading: companyDeptsLoading } = useApi(() => api.getCompanyDepartments(), []);
 
-  const topSkillsData = useMemo(() => {
-    if (!skills) return [];
-    return skills.slice(0, 10).map(s => ({ name: s.name, value: s.percentage }));
-  }, [skills]);
+  const topSkillsData = skills?.slice(0, 10).map(s => ({ name: s.name, value: s.percentage })) || [];
+  const topToolsData = tools?.slice(0, 10).map(t => ({ name: t.name, value: t.percentage })) || [];
+  const deptData = departments?.slice(0, 6).map(d => ({ name: d.department, value: d.count })) || [];
 
-  const topToolsData = useMemo(() => {
-    if (!tools) return [];
-    return tools.slice(0, 10).map(t => ({ name: t.name, value: t.percentage }));
-  }, [tools]);
-
-  const deptData = useMemo(() => {
-    if (!departments) return [];
-    return departments.slice(0, 6).map(d => ({ name: d.department, value: d.count }));
-  }, [departments]);
-
-  const radarData = useMemo(() => {
-    if (!companyAnalytics) return { data: [], labels: [] };
-    const top4 = companyAnalytics.slice(0, 4);
-    const maxJobs = Math.max(...top4.map(c => c.total_jobs)) || 1;
-
-    return {
-      data: top4.map(c => [
-        { axis: 'Research', value: (c.research_jobs / maxJobs) * 100 },
-        { axis: 'Engineering', value: (c.engineering_jobs / maxJobs) * 100 },
-        { axis: 'Remote', value: (c.remote_jobs / maxJobs) * 100 },
-        { axis: 'Senior', value: (c.senior_jobs / maxJobs) * 100 },
-        { axis: 'Total', value: (c.total_jobs / maxJobs) * 100 },
-      ]),
-      labels: top4.map(c => c.company),
-    };
-  }, [companyAnalytics]);
-
-  const loading = overviewLoading || skillsLoading || toolsLoading || deptsLoading;
+  const loading = overviewLoading || skillsLoading || toolsLoading || deptsLoading || companyDeptsLoading;
 
   if (loading) {
     return (
@@ -89,8 +60,8 @@ export function Dashboard() {
           <h3 style={{ marginBottom: '1rem', fontSize: '0.875rem', fontWeight: 600, color: 'var(--text-secondary)', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
             Company Comparison
           </h3>
-          {radarData.data.length > 0 && (
-            <RadarChart data={radarData.data} labels={radarData.labels} width={340} height={300} />
+          {companyDepts && companyDepts.length > 0 && (
+            <StackedBarChart data={companyDepts} width={480} height={340} />
           )}
         </Card>
         <Card>

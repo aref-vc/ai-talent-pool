@@ -16,26 +16,18 @@ export function BarChart({ data, width = 400, height = 300 }: BarChartProps) {
     const svg = d3.select(svgRef.current);
     svg.selectAll('*').remove();
 
-    const margin = { top: 20, right: 20, bottom: 20, left: 100 };
+    const margin = { top: 10, right: 50, bottom: 10, left: 100 };
     const innerWidth = width - margin.left - margin.right;
     const innerHeight = height - margin.top - margin.bottom;
 
     const maxValue = d3.max(data, d => d.value) || 0;
 
     const xScale = d3.scaleLinear().domain([0, maxValue]).range([0, innerWidth]);
-    const yScale = d3.scaleBand().domain(data.map(d => d.name)).range([0, innerHeight]).padding(0.3);
+    const yScale = d3.scaleBand().domain(data.map(d => d.name)).range([0, innerHeight]).padding(0.35);
 
     const g = svg.append('g').attr('transform', `translate(${margin.left},${margin.top})`);
 
-    // Gradient
-    const gradient = svg.append('defs')
-      .append('linearGradient')
-      .attr('id', 'bar-gradient')
-      .attr('x1', '0%').attr('x2', '100%');
-    gradient.append('stop').attr('offset', '0%').attr('stop-color', '#00d4ff');
-    gradient.append('stop').attr('offset', '100%').attr('stop-color', '#7c3aed');
-
-    // Bars
+    // Bars with lime color
     g.selectAll('rect')
       .data(data)
       .join('rect')
@@ -43,10 +35,11 @@ export function BarChart({ data, width = 400, height = 300 }: BarChartProps) {
       .attr('y', d => yScale(d.name) || 0)
       .attr('width', d => xScale(d.value))
       .attr('height', yScale.bandwidth())
-      .attr('fill', 'url(#bar-gradient)')
-      .attr('rx', 4);
+      .attr('fill', '#BEFF00')
+      .attr('rx', 3)
+      .attr('opacity', 0.9);
 
-    // Labels
+    // Labels (left side)
     g.selectAll('.label')
       .data(data)
       .join('text')
@@ -55,23 +48,28 @@ export function BarChart({ data, width = 400, height = 300 }: BarChartProps) {
       .attr('y', d => (yScale(d.name) || 0) + yScale.bandwidth() / 2)
       .attr('dy', '0.35em')
       .attr('text-anchor', 'end')
-      .attr('fill', '#a0a0b0')
-      .attr('font-size', '12px')
+      .attr('fill', '#E6E6CE')
+      .attr('font-size', '11px')
+      .attr('font-family', 'Urbanist, sans-serif')
       .text(d => d.name);
 
-    // Values
+    // Values (right side of bar)
     g.selectAll('.value')
       .data(data)
       .join('text')
       .attr('class', 'value')
-      .attr('x', d => xScale(d.value) + 8)
+      .attr('x', d => xScale(d.value) + 6)
       .attr('y', d => (yScale(d.name) || 0) + yScale.bandwidth() / 2)
       .attr('dy', '0.35em')
-      .attr('fill', '#ffffff')
-      .attr('font-size', '12px')
-      .attr('font-family', 'var(--font-mono)')
+      .attr('fill', '#B3B3A3')
+      .attr('font-size', '10px')
+      .attr('font-family', 'Berkeley Mono, JetBrains Mono, monospace')
       .text(d => `${d.value}%`);
   }, [data, width, height]);
 
-  return <svg ref={svgRef} width={width} height={height} />;
+  return (
+    <div style={{ display: 'flex', justifyContent: 'center' }}>
+      <svg ref={svgRef} width={width} height={height} />
+    </div>
+  );
 }

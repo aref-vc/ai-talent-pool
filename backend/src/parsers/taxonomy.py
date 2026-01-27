@@ -36,11 +36,6 @@ SKILL_TAXONOMY = {
         "vLLM": ["vllm"],
         "TensorRT": ["tensorrt"],
     },
-    "cloud_platforms": {
-        "AWS": ["aws", "amazon web services", "s3", "ec2", "lambda", "sagemaker"],
-        "GCP": ["gcp", "google cloud", "bigquery", "gce", "vertex ai"],
-        "Azure": ["azure", "microsoft azure"],
-    },
     "infrastructure": {
         "Kubernetes": ["kubernetes", "k8s"],
         "Docker": ["docker", "containerization"],
@@ -101,16 +96,6 @@ SKILL_TAXONOMY = {
         "Text-to-Speech": ["text-to-speech", "tts", "speech synthesis"],
         "Multimodal": ["multimodal", "multi-modal"],
     },
-    "ai_models": {
-        "GPT": ["gpt", "gpt-4", "gpt-3", "chatgpt"],
-        "Claude": ["claude"],
-        "Gemini": ["gemini"],
-        "LLaMA": ["llama", "llama2", "llama3"],
-        "Mistral": ["mistral"],
-        "Codex": ["codex"],
-        "DALL-E": ["dall-e", "dalle"],
-        "Copilot": ["copilot", "github copilot"],
-    },
     "data_processing": {
         "Apache Spark": ["spark", "pyspark"],
         "Apache Kafka": ["kafka"],
@@ -138,8 +123,29 @@ SKILL_TAXONOMY = {
     },
 }
 
-# Tools = SaaS products (subscriptions, services)
+# Tools = SaaS products (subscriptions, services, platforms)
 TOOL_TAXONOMY = {
+    "cloud_platforms": {
+        "AWS": ["aws", "amazon web services", "s3", "ec2", "lambda", "sagemaker"],
+        "GCP": ["gcp", "google cloud", "bigquery", "gce", "vertex ai"],
+        "Azure": ["azure", "microsoft azure"],
+    },
+    "ai_services": {
+        "OpenAI API": ["openai api", "gpt-4", "gpt-3", "chatgpt", "gpt"],
+        "Claude API": ["claude", "anthropic api"],
+        "Gemini API": ["gemini"],
+        "LLaMA": ["llama", "llama2", "llama3"],
+        "Mistral": ["mistral"],
+        "Codex": ["codex"],
+        "DALL-E": ["dall-e", "dalle"],
+        "GitHub Copilot": ["copilot", "github copilot"],
+        "Midjourney": ["midjourney"],
+        "Cursor": ["cursor ai"],
+        "Cohere": ["cohere"],
+        "Replicate": ["replicate"],
+        "Anthropic": ["anthropic"],
+        "Perplexity": ["perplexity"],
+    },
     "crm_sales": {
         "Salesforce": ["salesforce", "sfdc", "sales cloud"],
         "HubSpot": ["hubspot"],

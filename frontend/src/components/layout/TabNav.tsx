@@ -3,7 +3,8 @@ import { NavLink } from 'react-router-dom';
 const navItems = [
   { path: '/', label: 'Overview', icon: 'dashboard' },
   { path: '/companies', label: 'Companies', icon: 'apartment' },
-  { path: '/skills', label: 'Skills', icon: 'layers' },
+  { path: '/skills', label: 'Skills', icon: 'code' },
+  { path: '/tools', label: 'Tools', icon: 'handyman' },
   { path: '/jobs', label: 'Jobs', icon: 'work' },
 ];
 
@@ -11,8 +12,8 @@ export function TabNav() {
   return (
     <header
       style={{
-        background: 'var(--bg-secondary)',
-        borderBottom: '1px solid var(--border-color)',
+        background: 'var(--bg-elevated)',
+        borderBottom: '1px solid var(--border)',
         padding: '0 2rem',
         display: 'flex',
         alignItems: 'center',
@@ -25,12 +26,11 @@ export function TabNav() {
     >
       <div
         style={{
-          fontSize: '1.125rem',
+          fontSize: '1rem',
           fontWeight: 700,
-          background: 'var(--accent-gradient)',
-          WebkitBackgroundClip: 'text',
-          WebkitTextFillColor: 'transparent',
+          color: 'var(--lime)',
           whiteSpace: 'nowrap',
+          letterSpacing: '-0.01em',
         }}
       >
         AI Talent Pool
@@ -48,8 +48,8 @@ export function TabNav() {
               gap: '0.5rem',
               padding: '0.5rem 1rem',
               borderRadius: 'var(--border-radius-sm)',
-              color: isActive ? 'var(--accent-primary)' : 'var(--text-secondary)',
-              background: isActive ? 'rgba(0, 212, 255, 0.1)' : 'transparent',
+              color: isActive ? 'var(--cyan)' : 'var(--text-tertiary)',
+              background: isActive ? 'rgba(var(--cyan-rgb), 0.1)' : 'transparent',
               textDecoration: 'none',
               fontSize: '0.875rem',
               fontWeight: 500,
@@ -63,7 +63,7 @@ export function TabNav() {
       </nav>
 
       <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
-        <span style={{ color: 'var(--text-muted)', fontSize: '0.75rem' }}>
+        <span className="mono" style={{ color: 'var(--text-tertiary)', fontSize: '0.75rem' }}>
           8 Companies
         </span>
         <div
@@ -71,7 +71,7 @@ export function TabNav() {
             width: '6px',
             height: '6px',
             borderRadius: '50%',
-            background: 'var(--success)',
+            background: 'var(--emerald)',
           }}
         />
       </div>

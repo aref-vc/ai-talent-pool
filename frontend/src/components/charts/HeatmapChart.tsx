@@ -27,7 +27,10 @@ export function HeatmapChart({ data, width = 600, height = 400 }: HeatmapChartPr
     const yScale = d3.scaleBand().domain(companies).range([0, innerHeight]).padding(0.05);
 
     const maxCount = d3.max(data, d => d.count) || 1;
-    const colorScale = d3.scaleSequential(d3.interpolateBlues).domain([0, maxCount]);
+    // Electric Dark lime gradient
+    const colorScale = d3.scaleLinear<string>()
+      .domain([0, maxCount])
+      .range(['#1A1A18', '#BEFF00']);
 
     const g = svg.append('g').attr('transform', `translate(${margin.left},${margin.top})`);
 
@@ -69,5 +72,9 @@ export function HeatmapChart({ data, width = 600, height = 400 }: HeatmapChartPr
       .text(d => d);
   }, [data, width, height]);
 
-  return <svg ref={svgRef} width={width} height={height} />;
+  return (
+    <div style={{ display: 'flex', justifyContent: 'center' }}>
+      <svg ref={svgRef} width={width} height={height} />
+    </div>
+  );
 }

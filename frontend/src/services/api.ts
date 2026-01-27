@@ -1,4 +1,4 @@
-import type { Job, JobDetail, Company, AnalyticsOverview, Skill, CompanyAnalytics, DepartmentAnalytics, SkillMatrixEntry, DiscoveredTool } from '../types';
+import type { Job, JobDetail, Company, AnalyticsOverview, Skill, CompanyAnalytics, DepartmentAnalytics, SkillMatrixEntry, DiscoveredTool, CompanyDepartments, ToolCategory, CompanyTools, ToolCompanyMatrix } from '../types';
 
 const API_BASE = '/api';
 
@@ -37,6 +37,11 @@ export const api = {
   getByCompany: () => fetchJson<CompanyAnalytics[]>('/analytics/by-company'),
   getByDepartment: () => fetchJson<DepartmentAnalytics[]>('/analytics/by-department'),
   getSkillMatrix: () => fetchJson<SkillMatrixEntry[]>('/analytics/skill-matrix'),
+  getCompanyDepartments: () => fetchJson<CompanyDepartments[]>('/analytics/company-departments'),
+  getToolsByCategory: () => fetchJson<ToolCategory[]>('/analytics/tools-by-category'),
+  getToolsByCompany: () => fetchJson<CompanyTools[]>('/analytics/tools-by-company'),
+  getToolCompanyMatrix: (category?: string) =>
+    fetchJson<ToolCompanyMatrix[]>(`/analytics/tool-company-matrix${category ? `?category=${category}` : ''}`),
   // Separated skills and tools
   getAnalyticsSkills: (minCount = 3, limit = 50) =>
     fetchJson<DiscoveredTool[]>(`/analytics/skills?min_count=${minCount}&limit=${limit}`),

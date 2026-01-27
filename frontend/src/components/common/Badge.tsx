@@ -6,11 +6,12 @@ interface BadgeProps {
   style?: CSSProperties;
 }
 
+// Electric Dark palette variants
 const variantStyles: Record<string, CSSProperties> = {
-  default: { background: 'var(--bg-tertiary)', color: 'var(--text-secondary)' },
-  primary: { background: 'rgba(0, 212, 255, 0.15)', color: 'var(--accent-primary)' },
-  success: { background: 'rgba(16, 185, 129, 0.15)', color: 'var(--success)' },
-  warning: { background: 'rgba(245, 158, 11, 0.15)', color: 'var(--warning)' },
+  default: { background: 'var(--bg-accent)', color: 'var(--text-secondary)' },
+  primary: { background: 'rgba(0, 186, 254, 0.15)', color: 'var(--cyan)' },
+  success: { background: 'rgba(0, 222, 113, 0.15)', color: 'var(--emerald)' },
+  warning: { background: 'rgba(255, 192, 0, 0.15)', color: 'var(--amber)' },
 };
 
 export function Badge({ children, variant = 'default', style }: BadgeProps) {

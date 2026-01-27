@@ -1,4 +1,4 @@
-from collections import Counter
+from collections import Counter, defaultdict
 from .storage import StorageService
 from ..parsers.taxonomy import SKILL_TAXONOMY, TOOL_TAXONOMY, SKILL_ALIASES, TOOL_ALIASES
 
@@ -118,3 +118,137 @@ class AnalysisService:
             {"company": company, "skill": skill, "count": count}
             for (company, skill), count in matrix.items()
         ]
+
+    def get_company_departments(self) -> list[dict]:
+        """Get department breakdown per company for stacked bar chart."""
+        jobs = self.storage.get_all_jobs()
+        result = {}
+
+        # Define department classification
+        def classify_department(dept: str, title: str) -> str:
+            dept_lower = dept.lower()
+            title_lower = title.lower()
+
+            if "research" in dept_lower or "research" in title_lower:
+                return "Research"
+            if "engineer" in dept_lower or "engineer" in title_lower or "software" in dept_lower:
+                return "Engineering"
+            if "product" in dept_lower or "product" in title_lower:
+                return "Product"
+            if "design" in dept_lower or "design" in title_lower:
+                return "Design"
+            if "sales" in dept_lower or "business" in dept_lower or "sales" in title_lower:
+                return "Sales"
+            if "operations" in dept_lower or "ops" in dept_lower or "hr" in dept_lower or "people" in dept_lower:
+                return "Operations"
+            return "Other"
+
+        for job in jobs:
+            company = job["company"]
+            if company not in result:
+                result[company] = Counter()
+
+            category = classify_department(
+                job.get("department", ""),
+                job.get("title", "")
+            )
+            result[company][category] += 1
+
+        # Convert to list format for frontend
+        output = []
+        for company, counts in result.items():
+            categories = [
+                {"name": cat, "value": count}
+                for cat, count in counts.most_common()
+            ]
+            output.append({
+                "company": company,
+                "total_jobs": sum(counts.values()),
+                "categories": categories,
+            })
+
+        # Sort by total jobs descending
+        output.sort(key=lambda x: x["total_jobs"], reverse=True)
+        return output
+
+    def get_tools_by_category(self) -> list[dict]:
+        """Get tools organized by category with counts."""
+        jobs = self.storage.get_all_jobs()
+        category_tools = defaultdict(Counter)
+
+        for job in jobs:
+            text = f"{job.get('title', '')} {job.get('description', '')}".lower()
+            for alias, info in TOOL_ALIASES.items():
+                if alias in text:
+                    category_tools[info["category"]][info["name"]] += 1
+
+        result = []
+        for category, tools in category_tools.items():
+            tool_list = [
+                {"name": name, "count": count}
+                for name, count in tools.most_common()
+            ]
+            result.append({
+                "category": category,
+                "display_name": category.replace("_", " ").title(),
+                "tools": tool_list,
+                "total": sum(tools.values()),
+            })
+
+        result.sort(key=lambda x: x["total"], reverse=True)
+        return result
+
+    def get_tools_by_company(self) -> list[dict]:
+        """Get tool usage breakdown per company."""
+        jobs = self.storage.get_all_jobs()
+        company_tools = defaultdict(lambda: defaultdict(Counter))
+
+        for job in jobs:
+            company = job["company"]
+            text = f"{job.get('title', '')} {job.get('description', '')}".lower()
+            for alias, info in TOOL_ALIASES.items():
+                if alias in text:
+                    company_tools[company][info["category"]][info["name"]] += 1
+
+        result = []
+        for company, categories in company_tools.items():
+            cat_data = []
+            for category, tools in categories.items():
+                cat_data.append({
+                    "category": category,
+                    "display_name": category.replace("_", " ").title(),
+                    "tools": [{"name": n, "count": c} for n, c in tools.most_common(5)],
+                    "total": sum(tools.values()),
+                })
+            cat_data.sort(key=lambda x: x["total"], reverse=True)
+            result.append({
+                "company": company,
+                "categories": cat_data,
+            })
+
+        return result
+
+    def get_tool_company_matrix(self, category: str = None) -> list[dict]:
+        """Get tool usage matrix: which companies use which tools."""
+        jobs = self.storage.get_all_jobs()
+        matrix = defaultdict(lambda: defaultdict(int))
+
+        for job in jobs:
+            company = job["company"]
+            text = f"{job.get('title', '')} {job.get('description', '')}".lower()
+            for alias, info in TOOL_ALIASES.items():
+                if category and info["category"] != category:
+                    continue
+                if alias in text:
+                    matrix[info["name"]][company] += 1
+
+        result = []
+        for tool, companies in matrix.items():
+            result.append({
+                "tool": tool,
+                "companies": dict(companies),
+                "total": sum(companies.values()),
+            })
+
+        result.sort(key=lambda x: x["total"], reverse=True)
+        return result

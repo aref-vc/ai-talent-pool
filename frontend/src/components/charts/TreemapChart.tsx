@@ -13,14 +13,15 @@ interface TreemapChartProps {
   height?: number;
 }
 
+// Electric Dark palette by category
 const COLORS: Record<string, string> = {
-  languages: '#00d4ff',
-  ml_frameworks: '#7c3aed',
-  cloud_infra: '#10b981',
-  databases: '#f59e0b',
-  tools: '#ef4444',
-  ai_concepts: '#6366f1',
-  frameworks: '#ec4899',
+  languages: '#BEFF00',
+  ml_frameworks: '#00BAFE',
+  cloud_infra: '#00DE71',
+  databases: '#FFC000',
+  tools: '#F04E50',
+  ai_concepts: '#00BAFE',
+  frameworks: '#BEFF00',
 };
 
 export function TreemapChart({ data, width = 500, height = 300 }: TreemapChartProps) {
@@ -79,5 +80,9 @@ export function TreemapChart({ data, width = 500, height = 300 }: TreemapChartPr
       });
   }, [data, width, height]);
 
-  return <svg ref={svgRef} width={width} height={height} />;
+  return (
+    <div style={{ display: 'flex', justifyContent: 'center' }}>
+      <svg ref={svgRef} width={width} height={height} />
+    </div>
+  );
 }
