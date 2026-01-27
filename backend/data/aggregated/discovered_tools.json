@@ -1,0 +1,2151 @@
+[
+  {
+    "name": "teams",
+    "total_mentions": 2911,
+    "job_count": 1152,
+    "is_known": true,
+    "percentage": 75.8
+  },
+  {
+    "name": "asana",
+    "total_mentions": 960,
+    "job_count": 479,
+    "is_known": true,
+    "percentage": 31.5
+  },
+  {
+    "name": "claude",
+    "total_mentions": 555,
+    "job_count": 152,
+    "is_known": true,
+    "percentage": 10.0
+  },
+  {
+    "name": "go",
+    "total_mentions": 549,
+    "job_count": 370,
+    "is_known": true,
+    "percentage": 24.4
+  },
+  {
+    "name": "python",
+    "total_mentions": 546,
+    "job_count": 438,
+    "is_known": true,
+    "percentage": 28.8
+  },
+  {
+    "name": "qualified",
+    "total_mentions": 502,
+    "job_count": 494,
+    "is_known": true,
+    "percentage": 32.5
+  },
+  {
+    "name": "gpt",
+    "total_mentions": 390,
+    "job_count": 374,
+    "is_known": true,
+    "percentage": 24.6
+  },
+  {
+    "name": "gpt-3",
+    "total_mentions": 367,
+    "job_count": 364,
+    "is_known": true,
+    "percentage": 24.0
+  },
+  {
+    "name": "x.ai",
+    "total_mentions": 291,
+    "job_count": 275,
+    "is_known": false,
+    "percentage": 18.1
+  },
+  {
+    "name": "gemini",
+    "total_mentions": 288,
+    "job_count": 71,
+    "is_known": true,
+    "percentage": 4.7
+  },
+  {
+    "name": "chatgpt",
+    "total_mentions": 251,
+    "job_count": 114,
+    "is_known": true,
+    "percentage": 7.5
+  },
+  {
+    "name": "rust",
+    "total_mentions": 184,
+    "job_count": 139,
+    "is_known": true,
+    "percentage": 9.2
+  },
+  {
+    "name": "kubernetes",
+    "total_mentions": 182,
+    "job_count": 118,
+    "is_known": true,
+    "percentage": 7.8
+  },
+  {
+    "name": "javascript",
+    "total_mentions": 153,
+    "job_count": 78,
+    "is_known": true,
+    "percentage": 5.1
+  },
+  {
+    "name": "typescript",
+    "total_mentions": 151,
+    "job_count": 67,
+    "is_known": true,
+    "percentage": 4.4
+  },
+  {
+    "name": "harness",
+    "total_mentions": 144,
+    "job_count": 140,
+    "is_known": true,
+    "percentage": 9.2
+  },
+  {
+    "name": "pytorch",
+    "total_mentions": 120,
+    "job_count": 58,
+    "is_known": true,
+    "percentage": 3.8
+  },
+  {
+    "name": "react",
+    "total_mentions": 116,
+    "job_count": 90,
+    "is_known": true,
+    "percentage": 5.9
+  },
+  {
+    "name": "aws",
+    "total_mentions": 108,
+    "job_count": 91,
+    "is_known": true,
+    "percentage": 6.0
+  },
+  {
+    "name": "salesforce",
+    "total_mentions": 103,
+    "job_count": 47,
+    "is_known": true,
+    "percentage": 3.1
+  },
+  {
+    "name": "codex",
+    "total_mentions": 96,
+    "job_count": 19,
+    "is_known": true,
+    "percentage": 1.3
+  },
+  {
+    "name": "gcp",
+    "total_mentions": 87,
+    "job_count": 73,
+    "is_known": true,
+    "percentage": 4.8
+  },
+  {
+    "name": "azure",
+    "total_mentions": 84,
+    "job_count": 59,
+    "is_known": true,
+    "percentage": 3.9
+  },
+  {
+    "name": "terraform",
+    "total_mentions": 82,
+    "job_count": 72,
+    "is_known": true,
+    "percentage": 4.7
+  },
+  {
+    "name": "github",
+    "total_mentions": 77,
+    "job_count": 48,
+    "is_known": true,
+    "percentage": 3.2
+  },
+  {
+    "name": "datadog",
+    "total_mentions": 74,
+    "job_count": 71,
+    "is_known": true,
+    "percentage": 4.7
+  },
+  {
+    "name": "segment",
+    "total_mentions": 72,
+    "job_count": 50,
+    "is_known": true,
+    "percentage": 3.3
+  },
+  {
+    "name": "outreach",
+    "total_mentions": 71,
+    "job_count": 32,
+    "is_known": true,
+    "percentage": 2.1
+  },
+  {
+    "name": "jax",
+    "total_mentions": 71,
+    "job_count": 61,
+    "is_known": true,
+    "percentage": 4.0
+  },
+  {
+    "name": "miro",
+    "total_mentions": 69,
+    "job_count": 68,
+    "is_known": true,
+    "percentage": 4.5
+  },
+  {
+    "name": "geminiapp",
+    "total_mentions": 59,
+    "job_count": 39,
+    "is_known": false,
+    "percentage": 2.6
+  },
+  {
+    "name": "notion",
+    "total_mentions": 55,
+    "job_count": 37,
+    "is_known": true,
+    "percentage": 2.4
+  },
+  {
+    "name": "tensorflow",
+    "total_mentions": 51,
+    "job_count": 27,
+    "is_known": true,
+    "percentage": 1.8
+  },
+  {
+    "name": "workday",
+    "total_mentions": 48,
+    "job_count": 27,
+    "is_known": true,
+    "percentage": 1.8
+  },
+  {
+    "name": "bigquery",
+    "total_mentions": 46,
+    "job_count": 15,
+    "is_known": true,
+    "percentage": 1.0
+  },
+  {
+    "name": "slack",
+    "total_mentions": 42,
+    "job_count": 35,
+    "is_known": true,
+    "percentage": 2.3
+  },
+  {
+    "name": "claude.ai",
+    "total_mentions": 42,
+    "job_count": 13,
+    "is_known": false,
+    "percentage": 0.9
+  },
+  {
+    "name": "spark",
+    "total_mentions": 41,
+    "job_count": 31,
+    "is_known": true,
+    "percentage": 2.0
+  },
+  {
+    "name": "hubspot",
+    "total_mentions": 40,
+    "job_count": 14,
+    "is_known": true,
+    "percentage": 0.9
+  },
+  {
+    "name": "synthesia.io",
+    "total_mentions": 39,
+    "job_count": 13,
+    "is_known": false,
+    "percentage": 0.9
+  },
+  {
+    "name": "java",
+    "total_mentions": 39,
+    "job_count": 33,
+    "is_known": true,
+    "percentage": 2.2
+  },
+  {
+    "name": "revops",
+    "total_mentions": 38,
+    "job_count": 21,
+    "is_known": false,
+    "percentage": 1.4
+  },
+  {
+    "name": "golang",
+    "total_mentions": 38,
+    "job_count": 33,
+    "is_known": true,
+    "percentage": 2.2
+  },
+  {
+    "name": "netsuite",
+    "total_mentions": 37,
+    "job_count": 18,
+    "is_known": true,
+    "percentage": 1.2
+  },
+  {
+    "name": "ramp",
+    "total_mentions": 36,
+    "job_count": 19,
+    "is_known": true,
+    "percentage": 1.3
+  },
+  {
+    "name": "docker",
+    "total_mentions": 36,
+    "job_count": 34,
+    "is_known": true,
+    "percentage": 2.2
+  },
+  {
+    "name": "grafana",
+    "total_mentions": 32,
+    "job_count": 29,
+    "is_known": true,
+    "percentage": 1.9
+  },
+  {
+    "name": "nextjs",
+    "total_mentions": 28,
+    "job_count": 12,
+    "is_known": true,
+    "percentage": 0.8
+  },
+  {
+    "name": "figma",
+    "total_mentions": 26,
+    "job_count": 18,
+    "is_known": true,
+    "percentage": 1.2
+  },
+  {
+    "name": "nodejs",
+    "total_mentions": 26,
+    "job_count": 13,
+    "is_known": true,
+    "percentage": 0.9
+  },
+  {
+    "name": "tableau",
+    "total_mentions": 26,
+    "job_count": 25,
+    "is_known": true,
+    "percentage": 1.6
+  },
+  {
+    "name": "pulumi",
+    "total_mentions": 26,
+    "job_count": 20,
+    "is_known": true,
+    "percentage": 1.3
+  },
+  {
+    "name": "postgres",
+    "total_mentions": 24,
+    "job_count": 23,
+    "is_known": true,
+    "percentage": 1.5
+  },
+  {
+    "name": "looker",
+    "total_mentions": 23,
+    "job_count": 20,
+    "is_known": true,
+    "percentage": 1.3
+  },
+  {
+    "name": "dbt",
+    "total_mentions": 22,
+    "job_count": 12,
+    "is_known": true,
+    "percentage": 0.8
+  },
+  {
+    "name": "swift",
+    "total_mentions": 22,
+    "job_count": 14,
+    "is_known": true,
+    "percentage": 0.9
+  },
+  {
+    "name": "ansible",
+    "total_mentions": 22,
+    "job_count": 19,
+    "is_known": true,
+    "percentage": 1.3
+  },
+  {
+    "name": "mysql",
+    "total_mentions": 19,
+    "job_count": 19,
+    "is_known": true,
+    "percentage": 1.3
+  },
+  {
+    "name": "grpc",
+    "total_mentions": 19,
+    "job_count": 14,
+    "is_known": true,
+    "percentage": 0.9
+  },
+  {
+    "name": "cloudflare",
+    "total_mentions": 19,
+    "job_count": 19,
+    "is_known": true,
+    "percentage": 1.3
+  },
+  {
+    "name": "zoom",
+    "total_mentions": 18,
+    "job_count": 16,
+    "is_known": true,
+    "percentage": 1.1
+  },
+  {
+    "name": "oracle",
+    "total_mentions": 18,
+    "job_count": 14,
+    "is_known": true,
+    "percentage": 0.9
+  },
+  {
+    "name": "airflow",
+    "total_mentions": 17,
+    "job_count": 12,
+    "is_known": true,
+    "percentage": 0.8
+  },
+  {
+    "name": "transformers",
+    "total_mentions": 17,
+    "job_count": 15,
+    "is_known": true,
+    "percentage": 1.0
+  },
+  {
+    "name": "kafka",
+    "total_mentions": 17,
+    "job_count": 13,
+    "is_known": true,
+    "percentage": 0.9
+  },
+  {
+    "name": "prometheus",
+    "total_mentions": 15,
+    "job_count": 15,
+    "is_known": true,
+    "percentage": 1.0
+  },
+  {
+    "name": "remoteapply",
+    "total_mentions": 14,
+    "job_count": 14,
+    "is_known": false,
+    "percentage": 0.9
+  },
+  {
+    "name": "gitops",
+    "total_mentions": 14,
+    "job_count": 7,
+    "is_known": false,
+    "percentage": 0.5
+  },
+  {
+    "name": "jira",
+    "total_mentions": 13,
+    "job_count": 11,
+    "is_known": true,
+    "percentage": 0.7
+  },
+  {
+    "name": "prosemirror",
+    "total_mentions": 13,
+    "job_count": 6,
+    "is_known": false,
+    "percentage": 0.4
+  },
+  {
+    "name": "greenhouse.io",
+    "total_mentions": 13,
+    "job_count": 4,
+    "is_known": false,
+    "percentage": 0.3
+  },
+  {
+    "name": "postgresql",
+    "total_mentions": 13,
+    "job_count": 13,
+    "is_known": true,
+    "percentage": 0.9
+  },
+  {
+    "name": "clickhouse",
+    "total_mentions": 13,
+    "job_count": 12,
+    "is_known": true,
+    "percentage": 0.8
+  },
+  {
+    "name": "ray",
+    "total_mentions": 13,
+    "job_count": 10,
+    "is_known": true,
+    "percentage": 0.7
+  },
+  {
+    "name": "triton",
+    "total_mentions": 12,
+    "job_count": 7,
+    "is_known": true,
+    "percentage": 0.5
+  },
+  {
+    "name": "mcdonald",
+    "total_mentions": 11,
+    "job_count": 11,
+    "is_known": false,
+    "percentage": 0.7
+  },
+  {
+    "name": "linkedin",
+    "total_mentions": 11,
+    "job_count": 8,
+    "is_known": false,
+    "percentage": 0.5
+  },
+  {
+    "name": "youtube",
+    "total_mentions": 11,
+    "job_count": 11,
+    "is_known": false,
+    "percentage": 0.7
+  },
+  {
+    "name": "scala",
+    "total_mentions": 11,
+    "job_count": 11,
+    "is_known": true,
+    "percentage": 0.7
+  },
+  {
+    "name": "tiktok",
+    "total_mentions": 10,
+    "job_count": 4,
+    "is_known": false,
+    "percentage": 0.3
+  },
+  {
+    "name": "gong",
+    "total_mentions": 10,
+    "job_count": 10,
+    "is_known": true,
+    "percentage": 0.7
+  },
+  {
+    "name": "infrastructureengineering",
+    "total_mentions": 10,
+    "job_count": 10,
+    "is_known": false,
+    "percentage": 0.7
+  },
+  {
+    "name": "kotlin",
+    "total_mentions": 10,
+    "job_count": 8,
+    "is_known": true,
+    "percentage": 0.5
+  },
+  {
+    "name": "graphql",
+    "total_mentions": 10,
+    "job_count": 9,
+    "is_known": true,
+    "percentage": 0.6
+  },
+  {
+    "name": "infiniband",
+    "total_mentions": 10,
+    "job_count": 5,
+    "is_known": false,
+    "percentage": 0.3
+  },
+  {
+    "name": "argocd",
+    "total_mentions": 10,
+    "job_count": 9,
+    "is_known": true,
+    "percentage": 0.6
+  },
+  {
+    "name": "cpp",
+    "total_mentions": 9,
+    "job_count": 9,
+    "is_known": true,
+    "percentage": 0.6
+  },
+  {
+    "name": "power bi",
+    "total_mentions": 9,
+    "job_count": 9,
+    "is_known": true,
+    "percentage": 0.6
+  },
+  {
+    "name": "fastapi",
+    "total_mentions": 9,
+    "job_count": 8,
+    "is_known": true,
+    "percentage": 0.5
+  },
+  {
+    "name": "gpt-4",
+    "total_mentions": 9,
+    "job_count": 8,
+    "is_known": true,
+    "percentage": 0.5
+  },
+  {
+    "name": "mode",
+    "total_mentions": 8,
+    "job_count": 7,
+    "is_known": true,
+    "percentage": 0.5
+  },
+  {
+    "name": "redis",
+    "total_mentions": 8,
+    "job_count": 7,
+    "is_known": true,
+    "percentage": 0.5
+  },
+  {
+    "name": "express",
+    "total_mentions": 8,
+    "job_count": 8,
+    "is_known": true,
+    "percentage": 0.5
+  },
+  {
+    "name": "customer.io",
+    "total_mentions": 8,
+    "job_count": 2,
+    "is_known": true,
+    "percentage": 0.1
+  },
+  {
+    "name": "elevenlabs.io",
+    "total_mentions": 8,
+    "job_count": 5,
+    "is_known": false,
+    "percentage": 0.3
+  },
+  {
+    "name": "sap",
+    "total_mentions": 7,
+    "job_count": 7,
+    "is_known": true,
+    "percentage": 0.5
+  },
+  {
+    "name": "apache",
+    "total_mentions": 7,
+    "job_count": 7,
+    "is_known": true,
+    "percentage": 0.5
+  },
+  {
+    "name": "corpsec",
+    "total_mentions": 7,
+    "job_count": 4,
+    "is_known": false,
+    "percentage": 0.3
+  },
+  {
+    "name": "sketch",
+    "total_mentions": 7,
+    "job_count": 7,
+    "is_known": true,
+    "percentage": 0.5
+  },
+  {
+    "name": "square",
+    "total_mentions": 7,
+    "job_count": 7,
+    "is_known": true,
+    "percentage": 0.5
+  },
+  {
+    "name": "intercom",
+    "total_mentions": 6,
+    "job_count": 5,
+    "is_known": true,
+    "percentage": 0.3
+  },
+  {
+    "name": "salesloft",
+    "total_mentions": 6,
+    "job_count": 4,
+    "is_known": true,
+    "percentage": 0.3
+  },
+  {
+    "name": "monday",
+    "total_mentions": 6,
+    "job_count": 6,
+    "is_known": true,
+    "percentage": 0.4
+  },
+  {
+    "name": "copilot",
+    "total_mentions": 6,
+    "job_count": 4,
+    "is_known": true,
+    "percentage": 0.3
+  },
+  {
+    "name": "flux",
+    "total_mentions": 6,
+    "job_count": 6,
+    "is_known": true,
+    "percentage": 0.4
+  },
+  {
+    "name": "redshift",
+    "total_mentions": 6,
+    "job_count": 6,
+    "is_known": true,
+    "percentage": 0.4
+  },
+  {
+    "name": "flink",
+    "total_mentions": 6,
+    "job_count": 3,
+    "is_known": true,
+    "percentage": 0.2
+  },
+  {
+    "name": "trino",
+    "total_mentions": 6,
+    "job_count": 4,
+    "is_known": true,
+    "percentage": 0.3
+  },
+  {
+    "name": "infrasec",
+    "total_mentions": 6,
+    "job_count": 4,
+    "is_known": false,
+    "percentage": 0.3
+  },
+  {
+    "name": "fineng",
+    "total_mentions": 6,
+    "job_count": 4,
+    "is_known": false,
+    "percentage": 0.3
+  },
+  {
+    "name": "quickbooks",
+    "total_mentions": 6,
+    "job_count": 3,
+    "is_known": true,
+    "percentage": 0.2
+  },
+  {
+    "name": "cockroachdb",
+    "total_mentions": 6,
+    "job_count": 6,
+    "is_known": true,
+    "percentage": 0.4
+  },
+  {
+    "name": "nginx",
+    "total_mentions": 6,
+    "job_count": 5,
+    "is_known": true,
+    "percentage": 0.3
+  },
+  {
+    "name": "pagerduty",
+    "total_mentions": 6,
+    "job_count": 3,
+    "is_known": true,
+    "percentage": 0.2
+  },
+  {
+    "name": "google analytics",
+    "total_mentions": 5,
+    "job_count": 5,
+    "is_known": true,
+    "percentage": 0.3
+  },
+  {
+    "name": "cloudformation",
+    "total_mentions": 5,
+    "job_count": 5,
+    "is_known": false,
+    "percentage": 0.3
+  },
+  {
+    "name": "websocket",
+    "total_mentions": 5,
+    "job_count": 3,
+    "is_known": false,
+    "percentage": 0.2
+  },
+  {
+    "name": "dagster",
+    "total_mentions": 5,
+    "job_count": 5,
+    "is_known": true,
+    "percentage": 0.3
+  },
+  {
+    "name": "pandas",
+    "total_mentions": 5,
+    "job_count": 5,
+    "is_known": true,
+    "percentage": 0.3
+  },
+  {
+    "name": "angular",
+    "total_mentions": 5,
+    "job_count": 5,
+    "is_known": true,
+    "percentage": 0.3
+  },
+  {
+    "name": "martech",
+    "total_mentions": 5,
+    "job_count": 4,
+    "is_known": false,
+    "percentage": 0.3
+  },
+  {
+    "name": "systemverilog",
+    "total_mentions": 5,
+    "job_count": 4,
+    "is_known": false,
+    "percentage": 0.3
+  },
+  {
+    "name": "bizops",
+    "total_mentions": 5,
+    "job_count": 3,
+    "is_known": false,
+    "percentage": 0.2
+  },
+  {
+    "name": "zoominfo",
+    "total_mentions": 4,
+    "job_count": 2,
+    "is_known": true,
+    "percentage": 0.1
+  },
+  {
+    "name": "powerpoint",
+    "total_mentions": 4,
+    "job_count": 4,
+    "is_known": false,
+    "percentage": 0.3
+  },
+  {
+    "name": "designerengineering",
+    "total_mentions": 4,
+    "job_count": 4,
+    "is_known": false,
+    "percentage": 0.3
+  },
+  {
+    "name": "engineeruser",
+    "total_mentions": 4,
+    "job_count": 4,
+    "is_known": false,
+    "percentage": 0.3
+  },
+  {
+    "name": "engineerengineering",
+    "total_mentions": 4,
+    "job_count": 4,
+    "is_known": false,
+    "percentage": 0.3
+  },
+  {
+    "name": "devexengineering",
+    "total_mentions": 4,
+    "job_count": 4,
+    "is_known": false,
+    "percentage": 0.3
+  },
+  {
+    "name": "capex",
+    "total_mentions": 4,
+    "job_count": 2,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "github.io",
+    "total_mentions": 4,
+    "job_count": 4,
+    "is_known": false,
+    "percentage": 0.3
+  },
+  {
+    "name": "splunk",
+    "total_mentions": 4,
+    "job_count": 4,
+    "is_known": true,
+    "percentage": 0.3
+  },
+  {
+    "name": "revpro",
+    "total_mentions": 4,
+    "job_count": 4,
+    "is_known": false,
+    "percentage": 0.3
+  },
+  {
+    "name": "mongodb",
+    "total_mentions": 4,
+    "job_count": 4,
+    "is_known": true,
+    "percentage": 0.3
+  },
+  {
+    "name": "linear",
+    "total_mentions": 4,
+    "job_count": 4,
+    "is_known": true,
+    "percentage": 0.3
+  },
+  {
+    "name": "beam",
+    "total_mentions": 4,
+    "job_count": 4,
+    "is_known": true,
+    "percentage": 0.3
+  },
+  {
+    "name": "nue.io",
+    "total_mentions": 4,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "firestore",
+    "total_mentions": 4,
+    "job_count": 4,
+    "is_known": true,
+    "percentage": 0.3
+  },
+  {
+    "name": "vue",
+    "total_mentions": 4,
+    "job_count": 4,
+    "is_known": true,
+    "percentage": 0.3
+  },
+  {
+    "name": "vllm",
+    "total_mentions": 4,
+    "job_count": 3,
+    "is_known": true,
+    "percentage": 0.2
+  },
+  {
+    "name": "sendgrid",
+    "total_mentions": 4,
+    "job_count": 2,
+    "is_known": true,
+    "percentage": 0.1
+  },
+  {
+    "name": "rails",
+    "total_mentions": 4,
+    "job_count": 2,
+    "is_known": true,
+    "percentage": 0.1
+  },
+  {
+    "name": "opensearch",
+    "total_mentions": 4,
+    "job_count": 2,
+    "is_known": true,
+    "percentage": 0.1
+  },
+  {
+    "name": "deepminds",
+    "total_mentions": 4,
+    "job_count": 4,
+    "is_known": false,
+    "percentage": 0.3
+  },
+  {
+    "name": "okta",
+    "total_mentions": 3,
+    "job_count": 3,
+    "is_known": true,
+    "percentage": 0.2
+  },
+  {
+    "name": "hibob",
+    "total_mentions": 3,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "zendesk",
+    "total_mentions": 3,
+    "job_count": 3,
+    "is_known": true,
+    "percentage": 0.2
+  },
+  {
+    "name": "fivetran",
+    "total_mentions": 3,
+    "job_count": 3,
+    "is_known": true,
+    "percentage": 0.2
+  },
+  {
+    "name": "drift",
+    "total_mentions": 3,
+    "job_count": 3,
+    "is_known": true,
+    "percentage": 0.2
+  },
+  {
+    "name": "devrel",
+    "total_mentions": 3,
+    "job_count": 3,
+    "is_known": false,
+    "percentage": 0.2
+  },
+  {
+    "name": "jupyter",
+    "total_mentions": 3,
+    "job_count": 3,
+    "is_known": true,
+    "percentage": 0.2
+  },
+  {
+    "name": "servicenow",
+    "total_mentions": 3,
+    "job_count": 3,
+    "is_known": false,
+    "percentage": 0.2
+  },
+  {
+    "name": "jenkins",
+    "total_mentions": 3,
+    "job_count": 3,
+    "is_known": true,
+    "percentage": 0.2
+  },
+  {
+    "name": "iceberg",
+    "total_mentions": 3,
+    "job_count": 2,
+    "is_known": true,
+    "percentage": 0.1
+  },
+  {
+    "name": "prefect",
+    "total_mentions": 3,
+    "job_count": 3,
+    "is_known": true,
+    "percentage": 0.2
+  },
+  {
+    "name": "powershell",
+    "total_mentions": 3,
+    "job_count": 3,
+    "is_known": false,
+    "percentage": 0.2
+  },
+  {
+    "name": "memcached",
+    "total_mentions": 3,
+    "job_count": 2,
+    "is_known": true,
+    "percentage": 0.1
+  },
+  {
+    "name": "ruby",
+    "total_mentions": 3,
+    "job_count": 3,
+    "is_known": true,
+    "percentage": 0.2
+  },
+  {
+    "name": "winget",
+    "total_mentions": 3,
+    "job_count": 3,
+    "is_known": false,
+    "percentage": 0.2
+  },
+  {
+    "name": "serdes",
+    "total_mentions": 3,
+    "job_count": 2,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "netapp",
+    "total_mentions": 3,
+    "job_count": 2,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "metabase",
+    "total_mentions": 3,
+    "job_count": 3,
+    "is_known": true,
+    "percentage": 0.2
+  },
+  {
+    "name": "websockets",
+    "total_mentions": 3,
+    "job_count": 3,
+    "is_known": false,
+    "percentage": 0.2
+  },
+  {
+    "name": "anthrokrishi",
+    "total_mentions": 3,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "codemender",
+    "total_mentions": 3,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "protopie",
+    "total_mentions": 3,
+    "job_count": 3,
+    "is_known": false,
+    "percentage": 0.2
+  },
+  {
+    "name": "dudeperfect",
+    "total_mentions": 3,
+    "job_count": 3,
+    "is_known": false,
+    "percentage": 0.2
+  },
+  {
+    "name": "peopleops",
+    "total_mentions": 2,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "devex",
+    "total_mentions": 2,
+    "job_count": 2,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "amplitude",
+    "total_mentions": 2,
+    "job_count": 1,
+    "is_known": true,
+    "percentage": 0.1
+  },
+  {
+    "name": "yorkapply",
+    "total_mentions": 2,
+    "job_count": 2,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "analyticsengineering",
+    "total_mentions": 2,
+    "job_count": 2,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "franciscoapply",
+    "total_mentions": 2,
+    "job_count": 2,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "scientistengineering",
+    "total_mentions": 2,
+    "job_count": 2,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "enterpriseengineering",
+    "total_mentions": 2,
+    "job_count": 2,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "growthengineering",
+    "total_mentions": 2,
+    "job_count": 2,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "researchengineering",
+    "total_mentions": 2,
+    "job_count": 2,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "productengineering",
+    "total_mentions": 2,
+    "job_count": 2,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "securityengineering",
+    "total_mentions": 2,
+    "job_count": 2,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "operationsuser",
+    "total_mentions": 2,
+    "job_count": 2,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "manageruser",
+    "total_mentions": 2,
+    "job_count": 2,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "onetrust",
+    "total_mentions": 2,
+    "job_count": 2,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "edtech",
+    "total_mentions": 2,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "mulesoft",
+    "total_mentions": 2,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "modernloop",
+    "total_mentions": 2,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "brighthire",
+    "total_mentions": 2,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "apparmor",
+    "total_mentions": 2,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "vercel",
+    "total_mentions": 2,
+    "job_count": 2,
+    "is_known": true,
+    "percentage": 0.1
+  },
+  {
+    "name": "bigtable",
+    "total_mentions": 2,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "paperbench",
+    "total_mentions": 2,
+    "job_count": 2,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "appsec",
+    "total_mentions": 2,
+    "job_count": 2,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "offsec",
+    "total_mentions": 2,
+    "job_count": 2,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "scikit-learn",
+    "total_mentions": 2,
+    "job_count": 2,
+    "is_known": true,
+    "percentage": 0.1
+  },
+  {
+    "name": "marketo",
+    "total_mentions": 2,
+    "job_count": 2,
+    "is_known": true,
+    "percentage": 0.1
+  },
+  {
+    "name": "iterable",
+    "total_mentions": 2,
+    "job_count": 2,
+    "is_known": true,
+    "percentage": 0.1
+  },
+  {
+    "name": "braze",
+    "total_mentions": 2,
+    "job_count": 2,
+    "is_known": true,
+    "percentage": 0.1
+  },
+  {
+    "name": "mujoco",
+    "total_mentions": 2,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "cyclecloud",
+    "total_mentions": 2,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "networkmanager",
+    "total_mentions": 2,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "opex",
+    "total_mentions": 2,
+    "job_count": 2,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "recops",
+    "total_mentions": 2,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "fly.io",
+    "total_mentions": 2,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "rudderstack",
+    "total_mentions": 2,
+    "job_count": 1,
+    "is_known": true,
+    "percentage": 0.1
+  },
+  {
+    "name": "attentive",
+    "total_mentions": 2,
+    "job_count": 2,
+    "is_known": true,
+    "percentage": 0.1
+  },
+  {
+    "name": "webassembly",
+    "total_mentions": 2,
+    "job_count": 2,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "reactjs",
+    "total_mentions": 2,
+    "job_count": 2,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "django",
+    "total_mentions": 2,
+    "job_count": 2,
+    "is_known": true,
+    "percentage": 0.1
+  },
+  {
+    "name": "k8s",
+    "total_mentions": 2,
+    "job_count": 1,
+    "is_known": true,
+    "percentage": 0.1
+  },
+  {
+    "name": "quickset",
+    "total_mentions": 2,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "appkit",
+    "total_mentions": 2,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "valkey",
+    "total_mentions": 2,
+    "job_count": 2,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "numpy",
+    "total_mentions": 2,
+    "job_count": 1,
+    "is_known": true,
+    "percentage": 0.1
+  },
+  {
+    "name": "scipy",
+    "total_mentions": 2,
+    "job_count": 1,
+    "is_known": true,
+    "percentage": 0.1
+  },
+  {
+    "name": "coes",
+    "total_mentions": 2,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "phds",
+    "total_mentions": 2,
+    "job_count": 2,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "svelte",
+    "total_mentions": 2,
+    "job_count": 2,
+    "is_known": true,
+    "percentage": 0.1
+  },
+  {
+    "name": "solidworks",
+    "total_mentions": 2,
+    "job_count": 2,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "nevflynn",
+    "total_mentions": 2,
+    "job_count": 2,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "docusign",
+    "total_mentions": 2,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "elevenreader",
+    "total_mentions": 2,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "elevenreader.io",
+    "total_mentions": 2,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "helpdesk",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "leandata",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "freshdesk",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": true,
+    "percentage": 0.1
+  },
+  {
+    "name": "macbook",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "churnzero",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "powerbi",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": true,
+    "percentage": 0.1
+  },
+  {
+    "name": "brex",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": true,
+    "percentage": 0.1
+  },
+  {
+    "name": "biztech",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "onesource",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "corptax",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "wordpiece",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "pubchem",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "scifinder",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "jetbrains",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "pubsec",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "dask",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": true,
+    "percentage": 0.1
+  },
+  {
+    "name": "uniprot",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "genbank",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "dealhub",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "apollo",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": true,
+    "percentage": 0.1
+  },
+  {
+    "name": "govcloud",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "demandbase",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": true,
+    "percentage": 0.1
+  },
+  {
+    "name": "6sense",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": true,
+    "percentage": 0.1
+  },
+  {
+    "name": "astrazeneca",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "heroku",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": true,
+    "percentage": 0.1
+  },
+  {
+    "name": "c++",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": true,
+    "percentage": 0.1
+  },
+  {
+    "name": "deno",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": true,
+    "percentage": 0.1
+  },
+  {
+    "name": "bun",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": true,
+    "percentage": 0.1
+  },
+  {
+    "name": "dynamodb",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": true,
+    "percentage": 0.1
+  },
+  {
+    "name": "trustzone",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "virustotal",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "presto",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": true,
+    "percentage": 0.1
+  },
+  {
+    "name": "openhouse",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "tensorrt",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": true,
+    "percentage": 0.1
+  },
+  {
+    "name": "adyen",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": true,
+    "percentage": 0.1
+  },
+  {
+    "name": "braintree",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": true,
+    "percentage": 0.1
+  },
+  {
+    "name": "saltstack",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "mckinsey",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "openconfig",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "almalinux",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "fira",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "audiovisual",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "analogway",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "maxdiff",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "smartcompliance",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "infosec",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "postman",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": true,
+    "percentage": 0.1
+  },
+  {
+    "name": "devenv",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "partnerstack",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "finops",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "discord",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": true,
+    "percentage": 0.1
+  },
+  {
+    "name": "quantlib",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "shortdrama",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "jest",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": true,
+    "percentage": 0.1
+  },
+  {
+    "name": "playwright",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": true,
+    "percentage": 0.1
+  },
+  {
+    "name": "devtools",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "indesign",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "cute",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "operatereverse",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "flask",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": true,
+    "percentage": 0.1
+  },
+  {
+    "name": "cloudwatch",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "influxdb",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": true,
+    "percentage": 0.1
+  },
+  {
+    "name": "vuejs",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "opentelemetry",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "victoriametrics",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "supercomputing",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "springboot",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "kibana",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": true,
+    "percentage": 0.1
+  },
+  {
+    "name": "matplotlib",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": true,
+    "percentage": 0.1
+  },
+  {
+    "name": "sciencebachelor",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "primetime",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "powerartist",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "geminilive",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "platformdefine",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "neoclouds",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "graphcast",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "gencast",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "geopandas",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "redteaming",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "stratops",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "vibecoding",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "labview",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "alphachip",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "techstrat",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "dubbingstudio",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  },
+  {
+    "name": "workramp",
+    "total_mentions": 1,
+    "job_count": 1,
+    "is_known": false,
+    "percentage": 0.1
+  }
+]
