@@ -2,15 +2,25 @@ import re
 from collections import Counter, defaultdict
 from .storage import StorageService
 from ..parsers.taxonomy import SKILL_TAXONOMY, TOOL_TAXONOMY, SKILL_ALIASES, TOOL_ALIASES
+from ..parsers.text_analyzer import BOILERPLATE_PATTERNS
+
+# Pre-compile boilerplate patterns for efficiency
+_BOILERPLATE_COMPILED = [
+    re.compile(p, re.IGNORECASE | re.DOTALL)
+    for p in BOILERPLATE_PATTERNS
+]
 
 
 def _clean_job_text(text: str) -> str:
-    """Remove URLs and other non-requirement content from job text."""
+    """Remove URLs, boilerplate, and other non-requirement content from job text."""
     # Remove URLs (they contain tool names but aren't requirements)
     cleaned = re.sub(r'https?://[^\s<>"]+', ' ', text)
     cleaned = re.sub(r'href="[^"]*"', ' ', cleaned)
     # Remove HTML tags
     cleaned = re.sub(r'<[^>]+>', ' ', cleaned)
+    # Remove boilerplate sections (investor mentions, company intros, etc.)
+    for pattern in _BOILERPLATE_COMPILED:
+        cleaned = pattern.sub(' ', cleaned)
     return cleaned.lower()
 
 
@@ -72,17 +82,19 @@ class AnalysisService:
     def get_overview(self) -> dict:
         jobs = self.storage.get_all_jobs()
         all_skills = set()
+        all_companies = set()
         remote_count = 0
 
         for job in jobs:
             all_skills.update(job.get("skills", []))
+            all_companies.add(job.get("company", ""))
             if job.get("is_remote"):
                 remote_count += 1
 
         total = len(jobs) or 1
         return {
             "total_jobs": len(jobs),
-            "total_companies": 8,
+            "total_companies": len(all_companies),
             "total_skills": len(all_skills),
             "remote_percentage": round(remote_count / total * 100, 1),
         }

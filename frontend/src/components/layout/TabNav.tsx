@@ -1,4 +1,6 @@
 import { NavLink } from 'react-router-dom';
+import { useEffect, useState } from 'react';
+import { api } from '../../services/api';
 
 const navItems = [
   { path: '/', label: 'Overview', icon: 'dashboard' },
@@ -9,6 +11,11 @@ const navItems = [
 ];
 
 export function TabNav() {
+  const [companyCount, setCompanyCount] = useState<number | null>(null);
+
+  useEffect(() => {
+    api.getOverview().then(data => setCompanyCount(data.total_companies));
+  }, []);
   return (
     <header
       style={{
@@ -64,7 +71,7 @@ export function TabNav() {
 
       <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
         <span className="mono" style={{ color: 'var(--text-tertiary)', fontSize: '0.75rem' }}>
-          8 Companies
+          {companyCount !== null ? `${companyCount} Companies` : '...'}
         </span>
         <div
           style={{
